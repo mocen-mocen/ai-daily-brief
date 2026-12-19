@@ -1,29 +1,30 @@
 {
   "success": true,
-  "total_articles": 53,
+  "total_articles": 55,
   "categories": {
+    "chinese_ai": 25,
     "foreign_researcher": 13,
-    "foreign_media": 6,
-    "foreign_official": 9,
-    "chinese_ai": 25
+    "foreign_media": 9,
+    "foreign_official": 8
   },
   "sources": [
-    "Entrepreneur AI",
+    "InfoQ AI",
+    "Simon Willison",
     "Anthropic",
-    "Exa AI Search",
-    "BusinessToday AI",
+    "Andrej Karpathy",
+    "Lilian Weng",
+    "Google DeepMind",
+    "Entrepreneur AI",
     "Dario Amodei",
-    "Distill.pub",
+    "OpenAI Blog",
+    "AI Hub Today",
+    "Exa AI Search",
+    "Hacker News",
     "The Register AI",
     "量子位",
-    "Simon Willison",
-    "InfoQ AI",
-    "Andrej Karpathy",
-    "Hacker News",
-    "OpenAI Blog",
-    "Lilian Weng",
-    "Google DeepMind"
+    "BusinessToday AI",
+    "Distill.pub"
   ],
   "output_path": "dist/index.html",
-  "generated_at": "2026-12-18T17:39:29.416065"
+  "generated_at": "2026-12-19T04:47:02.524306"
 }
