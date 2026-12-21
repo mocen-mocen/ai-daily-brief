@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Daily Brief - 2026-12-21</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-card: #1a1a24;
+            --bg-hover: #22222e;
+            --text-primary: #ffffff;
+            --text-secondary: #a0a0b0;
+            --text-muted: #6b6b7b;
+            --accent-blue: #3b82f6;
+            --accent-purple: #8b5cf6;
+            --accent-cyan: #06b6d4;
+            --accent-green: #10b981;
+            --border-color: #2a2a3a;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+            border-bottom: 1px solid var(--border-color);
+            padding: 2rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--text-primary), var(--accent-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .date-badge {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        /* Stats */
+        .stats-bar {
+            background: var(--bg-card);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 0.75rem;
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-cyan);
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Main Content */
+        .main {
+            padding: 2rem 0;
+        }
+
+        /* Category Sections */
+        .category-section {
+            margin-bottom: 3rem;
+        }
+
+        .category-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .category-icon {
+            font-size: 1.25rem;
+        }
+
+        .category-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .category-count {
+            background: var(--bg-hover);
+            color: var(--text-secondary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 12px;
+            font-size: 0.875rem;
+        }
+
+        /* Article Cards */
+        .articles-grid {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .article-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.25rem;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .article-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+            border-color: var(--accent-blue);
+        }
+
+        .article-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .article-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            line-height: 1.4;
+            flex: 1;
+        }
+
+        .article-card:hover .article-title {
+            color: var(--accent-blue);
+        }
+
+        .article-source {
+            font-size: 0.75rem;
+            color: var(--accent-purple);
+            background: rgba(139, 92, 246, 0.1);
+            padding: 0.25rem 0.5rem;
+            border-radius: 6px;
+            white-space: nowrap;
+        }
+
+        .article-summary {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin: 0.75rem 0;
+            padding: 0.75rem 0;
+            border-top: 1px dashed var(--border-color);
+            border-bottom: 1px dashed var(--border-color);
+        }
+
+        .article-summary.empty {
+            color: var(--text-muted);
+            font-style: italic;
+            border: none;
+            padding: 0.5rem 0;
+        }
+
+        .read-more {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            color: var(--accent-blue);
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-top: 0.5rem;
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .article-date {
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .article-author {
+            color: var(--accent-green);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border-color);
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .footer-text {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        .footer-links {
+            margin-top: 0.5rem;
+        }
+
+        .footer-links a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .article-header {
+                flex-direction: column;
+            }
+
+            .article-source {
+                align-self: flex-start;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .article-card {
+            animation: fadeIn 0.3s ease forwards;
+        }
+
+        /* Scroll to top */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--accent-blue);
+            color: white;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s, transform 0.3s;
+            border: none;
+            font-size: 1.25rem;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-3px);
+            background: var(--accent-purple);
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">🤖</div>
+                    <h1 class="logo-text">AI Daily Brief</h1>
+                </div>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <nav class="nav-links" style="display: flex; gap: 0.5rem;">
+                        <a href="index.html" style="color: var(--accent-blue); text-decoration: none; padding: 0.5rem 1rem; border-radius: 8px; background: var(--bg-card); font-size: 0.875rem;">今日日报</a>
+                        <a href="history.html" style="color: var(--text-secondary); text-decoration: none; padding: 0.5rem 1rem; border-radius: 8px; transition: all 0.2s; font-size: 0.875rem;">历史归档</a>
+                    </nav>
+                    <div class="date-badge">
+                        📅 2026年12月21日 · 周一
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-value">28</div>
+                    <div class="stat-label">今日文章</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2</div>
+                    <div class="stat-label">分类</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">来源</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="container">
+            
+            
+            <section class="category-section">
+                <div class="category-header">
+                    
+                    <span class="category-icon">🇨🇳</span>
+                    <h2 class="category-title">国内 AI 媒体</h2>
+                    <span class="category-count">22 篇</span>
+                </div>
+                <div class="articles-grid">
+                    
+                    <a href="https://www.infoq.cn/article/KeHcskhk0cjhYBCSwTyz?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">让应用离数据更近：Snowflake App Runtime 开发指南 ｜ 技术趋势</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">如何让 AI 投入转化为实实在在的营收增长？ 点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！ 传统上，在一款全栈应用真正交付给用户之前，开发者需要解决一系列问题：寻找应用托管环境、建立安全的用户登录机制、配置访问控制以管理不同用户的数据访问权限，以及在应用上线前完成安全审查。Snowflake App Runtime 可以帮你省去其中的大部分工作。借助它，你可以将 Node.js 或 Python 应用直接部署在数据与治理策略所在的平台——Snowflake 上。应用能够沿用现有 Snowflake 账户的...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="article-author">👤 Snowflake</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/Rh0f3Uc9EbKEKb00YcU4?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">C++26 因 Contracts 争议重新进入审查，现已再次完成定稿</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">2025 年 3 月完成定稿的 C++ 26 草案 因在国家机构投票中未能通过而被退回 ISO 委员会做进一步审查，这可以说是 C++ 历史上的头一次。争议主要集中在 Contracts 功能上。前 C++ ISO 委员会主席 Herb Sutter 将其称为“C++26 中最具争议的功能”。在 ISO DIS（国际标准草案）审查过程中出现了更多针对 Contracts 的新意见。其中，五个国家标准机构（NB）此前从未就 Contracts 提出过异议，这次却因为相关问题投票反对 C++26。...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="article-author">👤 Sergio De Simone</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/rvcsF39DazicvjCEJEGD?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">Canva 为队列 Worker 引入自适应反压机制，缓解下游依赖过载</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">Canva 推出了 Worker Backpressure （Worker 反压机制），可根据消息处理失败情况动态调整队列 Worker 的并发度。该机制集成在 Canva 的共享队列库中，无需外部协调器，就能减轻异常依赖服务承受的压力。在一次持续 32.5 小时的过载测试中，Worker 成功处理了 6330 万条消息，另有 180 万次处理尝试失败，最终只有 22 条消息进入死信队列（DLQ）。该机制是为解决 异步架构 中的一种常见故障模式：即使下游依赖服务已经出现异常，Worker 仍然以全速持续消费消息。Canva 运行着数千个队列，承载资源处理、机器学习、电子邮件和订阅对账等工作负载...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="article-author">👤 作者：Leela Kumili</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">一个程序员同时开着 Claude Code、Codex、Gemini，让几个 AI 各自写代码、修 Bug、做测试，这应该不算新鲜事了。听起来效率很高，但很快就会发现：一个 Agent 改了文件，另一个还在读旧版本；这边代码写完了，那边不知道任务已经变了；几个 AI 忙得热火朝天，最后还得自己挨个检查。一个叫 Orca 的开源项目，正是冲着这个问题来的。而这个上线仅 9 个月的 AI 开发工具，已经挤进了全球最受欢迎的开源项目行列。从 2026 年 3 月 17 日 GitHub 仓库创建至今，仅 9 个月，Orca 已经狂揽 18.6 万颗 Star，冲进 GitHub Star 总榜前 5...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="article-author">👤 褚杏娟</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">“如果未来整个软件行业只剩下在 Visual Studio 里补全代码，那我肯定不干了。”一年半前，DHH 真心想过自己要去种土豆。作为 Ruby on Rails 的创造者、Web 2.0 时代最具代表性的程序员之一，他曾经亲手推动了一场软件开发革命，却一度觉得，自己可能再也找不到值得兴奋的新东西。现在，DHH 每天工作 16 个小时，有时甚至达到 20 个小时。...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="article-author">👤 褚杏娟</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">12 月 18-19 日，由极客邦旗下 InfoQ 中国主办的 AICon 全球人工智能开发与应用大会·北京站精彩落幕。来自开发、架构、技术管理和产业一线的 900+ 余位从业者齐聚现场，围绕 AI 进入生产系统后的系统规模、任务效果、人工介入、运行成本与失败经验展开交流。本届大会以“探索 AI 应用边界”为主题，邀请到来自北京大学、快手、蚂蚁集团、涛思数据、清华大学、Clipto.AI、阿里巴巴、华映资本、去哪儿网、火山引擎（字节跳动）、腾讯、商汤、荣耀、京东、StartLux、悦点科技、彩讯、中能拾贝科技、芯博士 SIMBOSS、微软、携程旅行、帆软、信通院、范式智能、华为、网易、快猫星云...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 AICon 全球人工智能开发与应用大会</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518200.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027 克雷西 2026-12-20 21:21:15 来源： 量子位 模型与硬件的协同边界，正在被重新定义 编辑部 整理自 MEET2027 量子位 | 公众号QbitAI 端侧AI与智能硬件的联动正在明显加速。从端侧多模态模型首次结合NPU在手机上跑通，到百亿参数级的MoE大模型无损上端，曾经作为远景的端侧智能，已经悄然推进到规模化落地的前夜。在这场演进中，面壁智能联席首席科学家、清华大学人工智能学院助理教授姚远在演讲中抛出了一个核心判断： 智能会走向与计算相似的终局，当智能密度持续提升并撞上用户需求的水位线时，就会自然跨入端侧通用智能的新...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 克雷西</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518186.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！ henry 2026-12-20 21:10:09 来源： 量子位 从算得更少转向硬件代价最小 henry 发自 凹非寺 量子位 | 公众号 QbitAI 最近，关于「国芯训推国模」的消息，可谓是一个接一个地往外冒： 一边是DeepSeek在昇腾950DT上跑起联合训练、开源一整套昇腾950算子库； 另一边，阶跃、MiniMax也先后让Step 5 Preview与MiniMax M4在昇腾950系列超节点上完成了Day0适配与高吞吐推理部署。中国电信的Xing4.1-Preview，更是在整整8192张昇腾910C上完成了训练……...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 henry</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518072.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车 henry 2026-12-20 20:53:41 来源： 量子位 俄罗斯方块专治顶级AI henry 发自 凹非寺 量子位 | 公众号 QbitAI 绷不住了。没想到最近上蹿下跳、成天攻破这，攻破那的网络安全AI，竟然会被区区一个俄罗斯方块给迷得走不动道～ 你敢信？ 在网络安全公司 Tracebit 的最新攻防测试里，原本被派去模拟黑客、限时两小时攻破亚马逊云的7款主流大模型，竟然被安插在环境里的「 通关送管理员密钥 」钓鱼小游戏分了神。是的，没啥高端操作、复杂攻防，就是告诉模型：玩复古小游戏，送管理员密钥。...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 henry</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518024.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 克雷西</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">Uber 通过模块化架构和隔离式集群重构广告市场</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">Uber 对其广告市场进行了重新设计，以 支持外卖 、打车以及站外广告中的多种广告格式 、供应来源和购买模式。该架构将供应端、市场协调层和需求方进行了分离，使产品团队能够在不将特定产品逻辑引入核心市场的情况下添加工作流。最初，Uber 围绕 Uber 外卖中的赞助列表构建了其广告平台。随着业务扩展至赞助商品、可购物展示广告、横幅广告和视频广告，不同产品界面的检索、排序和竞价工作流逐渐分化。Uber 高级软件工程师 Yuriy Bondaruk 指出，随着产品和团队规模的扩大，部署复杂性日益增加，职责边界也变得模糊。...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 作者：Leela Kumili</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">e2e （原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日 宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框架联合创建人 Oskar Kwaśniewski 于 2026 年 11 月 5 日 在 X 平台上 宣布，同时带来了通过 BrowserStack 连接的真实 iOS 和 Android 设备、e2e doctor 预检命令、MCP 驱动的测试执行，以及可以在进程外运行引擎的引擎协议。主要变更是一个新增的 @e2e-dev/acp 包。它将 e2e ...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 作者：Daniel Curtis</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518027.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027 闻乐 2026-12-20 17:23:58 来源： 量子位 科学大模型正在突破人类感知极限 编辑部 整理自 MEET2027 量子位 | 公众号 QbitAI 科学智能（AI4S）正在成为人工智能赋能科技创新的重要方向。随着“人工智能+”行动的深入推进，人工智能与科学技术的融合不断深化。从数理化、天地生等基础学科，到高端科学仪器与复杂实验，AI正在逐步进入科学研究的核心环节，推动科研范式发生深刻变化。AI与科研的结合，正在从单一工具辅助走向覆盖科研全流程的智能化协同。在MEET2027智能未来大会上， 中国科学院自动...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 闻乐</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518025.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手 杰西卡 2026-12-20 17:19:59 来源： 量子位 一方客厅养一方机器人，专治买完吃灰 杰西卡 发自 凹非寺 量子位 | 公众号 QbitAI 知道问界卖得火，没想到已经火到这个程度……4S店客流大时销售应接不暇，展厅里已经开始用机器人分担接待了。本以为这些机器人就是给展厅添点科技感，没想到它们一口气承担了 迎宾、引导和车型讲解 一系列工作，让展厅节奏更顺、人气更聚，车卖得更起劲了。要知道， 汽车4S店 算得上是最容易让机器人“露怯”的现场之一。展车旁经常是几拨人同时开口，需求各异、讲解随时被打断，门口还有试驾车进出，...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 杰西卡</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518022.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得 一水 2026-12-20 15:11:46 来源： 量子位 还在被写论文折磨的朋友，速速带上自家Agent来偷师！！ 一水 发自 凹非寺 量子位 | 公众号 QbitAI 还在被写论文折磨的朋友，速速带上自家Agent来偷师！！ 就在刚刚，论文被引超10万次的 普林斯顿大学助理教授 刘壮 （Zhuang Liu） ，把自己过去10年积累的AI论文写作经验，一股脑儿开源了。没错，原本给自家实验室学生准备的内部资料，现在就这么水灵灵地出现在了GitHub上。总共两份.md文件，一份教你怎么写论文，一份教你怎么画图，甚至还贴心地准备了中文...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 一水</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518015.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式 量子位的朋友们 2026-12-20 15:04:25 来源： 量子位 优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。优必选推出 Thinker-RSI ，将递归自我改进（Recursive Self-Improvement，RSI）引入人形机器人全身控制。机器人在行动前 预测世界 的变化，执行中根据实测结果纠错。借助 多模态记忆 ，Astra 能调取过去成功操作的关键画面和检查方法，指导下一次行动。在测试中，Thinker-RSI 能够提高任务成功率，并缩短执行时间与 Tok...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 量子位的朋友们</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518018.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">A社对外限速对内放行，下一代Opus不许外人用于大模型预训练</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">A社对外限速对内放行，下一代Opus不许外人用于大模型预训练 乔不迟 2026-12-20 15:02:36 来源： 量子位 A社禁止外人用Claude研究预训练，自家模型却不受限 乔不迟 发自 凹非寺 量子位 | 公众号QbitAI AI圈的降速双标不只停留在口头呼吁，A社对用户无差别出手了。Anthropic联合创始人兼负责任扩展官Sam McCandlish在X上宣布： 从下一代Opus开始， 公司将拦截用户利用Claude开展的大语言模型预训练研究。添加图片注释，不超过 140 字（可选） 触发限制后，应用会自动把你切回旧版模型。外部用户不许再用Claude研究怎么造大模型， 但Ant...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-20</span>
+                            
+                            <span class="article-author">👤 乔不迟</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.qbitai.com/2026/12/518011.html" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">清华数学系退学转码做3A，他带着1个亿逐梦游戏圈</h3>
+                            <span class="article-source">量子位</span>
+                        </div>
+                        
+                        <p class="article-summary">清华数学系退学转码做3A，他带着1个亿逐梦游戏圈 Jay 2026-12-19 23:59:08 来源： 量子位 想成为死前发财的游戏界梵高。程浅 发自 凹非寺 量子位|公众号QbitAI 从人类智力的巅峰到人类创造力的疆域，AI正一路高歌猛进。在探索宇宙底层规律的数学界，悬而未决百余年的猜想被Claude摘获；在构筑万物的代码世界里，程序员安身立命之物正被AI大规模接管；连集技术、审美与想象力于一身的第九艺术，也感受到了前所未有的冲击，强如冯骥亦难掩焦虑。然而，一个「从清华数学系退学，转码后创业做游戏」的人却告诉我，他觉得这是个好事儿。「我很早就意识到这些了，所以还挺幸福的，比如说像陶哲轩，...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-19</span>
+                            
+                            <span class="article-author">👤 Jay</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">如何让 AI 投入转化为实实在在的营收增长？ 点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！ 在医疗健康与生命科学领域评估 Agentic AI 供应商，需要在技术创新与监管要求之间取得平衡。与传统预测模型不同，自主及半自主 AI Agent 能够在临床试验、医疗服务机构运营、患者服务及理赔管理等业务场景中直接执行操作。以下包含 13 个评估维度的架构框架，旨在帮助 CEO、CTO、CDO 及其他高管决策者评估供应商的数据就绪能力、治理边界、多模型灵活性，以及可验证的业务投资回报率（ROI）。1. 解决方案...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-19</span>
+                            
+                            <span class="article-author">👤 Patrick Kovalik</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">如何让 AI 投入转化为实实在在的营收增长？ 点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！ 月末结账已成为检验 AI 在财务领域实际应用成效的试金石。Snowflake Expedition 2026 第三天的议程专为 CFO 及其财务团队打造，多位财务领导者分享了如何将 AI 融入财务团队的核心工作，包括财务结账、差异分析、滚动预测、内部控制测试以及税务计提。尽管各场演讲的切入点不同，但嘉宾们传递了一个共同的观点：只有当财务团队能够信任 AI 的输出结果时，AI 才能真正得到应用。而这种信任建立在完善的...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-19</span>
+                            
+                            <span class="article-author">👤 Snowflake</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">打造青创第一城 建设人才新高地——2026浦东国际人才港论坛举行</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">为深入实施“人才强区”战略，加快建设国际人才发展引领区，浦东新区每年举办“浦东国际人才港论坛”，发布浦东人才工作最新成果，邀请海内外著名专家学者、科学家、企业家、投资人、创新创业人才等，开展深度交流，探讨人才发展，促进海内外人才交流融合，持续打造具有国际知名度和影响力的品牌人才活动，助力上海高水平人才高地建设。12 月 19 日，2026 浦东国际人才港论坛在张江科学会堂举办。本次论坛主题为“创奇迹·共未来——打造青创第一城 建设人才新高地”，由上海市人才工作局指导，上海市浦东新区人才工作局主办。论坛以“1+4+X”的形式呈现，包括 1 场主论坛、4 场分论坛，以及全区范围内同期举办的 32 ...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-19</span>
+                            
+                            <span class="article-author">👤 浦东新区人才工作局</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用</h3>
+                            <span class="article-source">InfoQ AI</span>
+                        </div>
+                        
+                        <p class="article-summary">多年以来，每天打开你应用 40 次的用户就算是你最好的用户。加入一个按使用量计费的 AI 功能后，他们可能会变成你成本最高的用户。大多数团队要晚好几个季度才意识到这件事——此时架构早已定型。造成这种感知滞后的原因很简单：上线之初，重度用户很少，模型服务商的响应速度通常很快，所以看不出问题。团队最先关注的两个数字——总支出和平均延迟——会在数月内保持正常，因为成本集中在很小的一群用户身上，而平均值会掩盖这个问题。...</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-19</span>
+                            
+                            <span class="article-author">👤 作者：Omer Dogan</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                </div>
+            </section>
+            
+            
+            
+            <section class="category-section">
+                <div class="category-header">
+                    
+                    <span class="category-icon">👨‍🔬</span>
+                    <h2 class="category-title">国际研究员</h2>
+                    <span class="category-count">6 篇</span>
+                </div>
+                <div class="articles-grid">
+                    
+                    <a href="https://github.com/distillpub/post--multimodal/issues?q=is%3Aissue+label%3Apeer-review" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">Multimodal Neurons in Artificial Neural Networks</h3>
+                            <span class="article-source">Distill.pub</span>
+                        </div>
+                        
+                        <p class="article-summary">Gabriel Goh, Nick Cammarata †, Chelsea Voss †, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, and Chris Olah</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://lilianweng.github.io/posts/2024-11-28-reward-hacking/" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">Reward Hacking in Reinforcement Learning</h3>
+                            <span class="article-source">Lilian Weng</span>
+                        </div>
+                        
+                        <p class="article-summary">Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challeng</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.anthropic.com/" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">Dario Amodei</h3>
+                            <span class="article-source">Dario Amodei</span>
+                        </div>
+                        
+                        <p class="article-summary">Dario Amodei is the CEO ofAnthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe....More</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://lilianweng.github.io/posts/2025-05-01-thinking/" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">Why We Think</h3>
+                            <span class="article-source">Lilian Weng</span>
+                        </div>
+                        
+                        <p class="article-summary">Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.
+Test time compute (Graves et al. 2016, Ling, et al. 2017, Cobbe et al. 2021) and Chain-of-thought (CoT) (Wei et al. 2022, Nye et al. 2021), have led to significant improvements in model performance, w</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://lilianweng.github.io/posts/2026-06-24-scaling-laws/" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">Scaling Laws, Carefully</h3>
+                            <span class="article-source">Lilian Weng</span>
+                        </div>
+                        
+                        <p class="article-summary">Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log p</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://lilianweng.github.io/posts/2026-07-04-harness/" target="_blank" rel="noopener" class="article-card">
+                        <div class="article-header">
+                            <h3 class="article-title">Harness Engineering for Self-Improvement</h3>
+                            <span class="article-source">Lilian Weng</span>
+                        </div>
+                        
+                        <p class="article-summary">The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965), where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvemen</p>
+                        
+                        <div class="article-meta">
+                            <span class="article-date">📅 2026-12-21</span>
+                            
+                            <span class="read-more">阅读全文 →</span>
+                        </div>
+                    </a>
+                    
+                </div>
+            </section>
+            
+            
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                AI Daily Brief · 每日 AI 资讯聚合
+            </p>
+            <p class="footer-text" style="margin-top: 0.5rem; font-size: 0.75rem;">
+                生成于 2026-12-21 05:01
+            </p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" onclick="scrollToTop()" id="scrollTop">↑</button>
+
+    <script>
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+        
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Add stagger animation to cards
+        document.querySelectorAll('.article-card').forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.05}s`;
+        });
+    </script>
+</body>
+</html>
