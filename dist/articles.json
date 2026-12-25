@@ -1,5 +1,425 @@
 [
   {
+    "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+    "url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article",
+    "summary": "考虑移动应用中的一种常见模式：屏幕显示的内容取决于登录用户是谁、该用户在这个屏幕上的角色和权限，以及控件的状态。一旦涉及多个角色、多个屏幕，以及因登录用户不同而行为各异的控件，组合数量就会呈指数级增长。在移动应用中，有一个用于开启或关闭共享恒温器的开关。不同用户看到的状态完全不同： 拥有全部权限的用户会看到该开关可见且处于启用状态。...",
+    "published": "2026-12-25T13:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "作者：Shoumik Chakravarty"
+  },
+  {
+    "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
+    "url": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
+    "summary": "这三年多跑了上百家企业，我发现大家推 AI 最怕的不是没买工具，而是两头脱节：老板想看账本，员工在聊工具；课上听着热血沸腾，周一回到工位照样手工做表。为了把我们过去三四年真刀真枪跑出来的“ +AI 七步法 ”摊开来讲，又不至于让你一口气滑屏幕滑到手酸，我们把这篇一万多字的实战长文拆成了上下两篇： 今天这篇【上篇】， 专治“不知道 AI 该用在哪、算不清商业账”。先说说为什么大多数人买了桌面智能体还在当聊天框用，再手把手拆前四步（场景挖掘四步法），帮你在回工位的第一天就把真场景挖出来、把账算明白。下一篇【下篇】，接着拆整套七步法的后三步：怎么把需求问明白、怎么把工作台搭起来，再配四个真实课堂现场...",
+    "published": "2026-12-25T13:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "极客时间企业版"
+  },
+  {
+    "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+    "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
+    "summary": "微软宣布，GitHub Copilot 应用与 Azure DevOps 的集成进入公开预览阶段。代码仓库托管在 Azure Repos 上的团队，也可以使用 GitHub 桌面应用中的编码智能体。Azure DevOps 产品经理 Dan Hellem 在 Azure DevOps 博客 上表示，这项集成让智能体可以在会话中直接操作 Azure DevOps 仓库，包括创建分支、修改代码、提交变更和发起拉取请求（PR）。Copilot 应用是一款独立的桌面应用，用于将编码任务委派给 AI 智能体。InfoQ 曾在 6 月报道该应用的 技术预览。...",
+    "published": "2026-12-25T12:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "作者： Matt Saunders"
+  },
+  {
+    "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+    "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
+    "summary": "2026 年最值得注意的人才信号，不是某个岗位涨薪，而是某个岗位突然被大量招。Indeed 平台上，FDE 相关职位从 2025 年 4 月的 643 个涨到 2026 年 4 月的 5330 个，一年同比增长约 729%。同一时期，OpenAI 联合 TPG 等机构发起 DeployCo，首期合计承诺出资约 40 亿美元；Anthropic 与黑石、Hellman & Friedman、高盛组建服务公司，据报道规模约 15 亿美元。很多公司试点做了不少，token 烧了不少，Demo 看着也挺好，一到上线就推不动：真实数据要接、权限要过、流程要改、合规要审，还得有人为最终结果负责。...",
+    "published": "2026-12-25T12:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "极客时间企业版"
+  },
+  {
+    "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+    "url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM?utm_source=rss&utm_medium=article",
+    "summary": "如何让 AI 投入转化为实实在在的营收增长？ 点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！ 降低 AI 应用的成本，不应以牺牲业务所依赖的质量为代价。然而，面对多种模型和 Prompt 选项，团队如何判断哪种配置能够以更低的成本满足质量要求？ 以交友平台或客户服务应用等消息类应用为例。这类应用可以利用 Cortex AI Functions 总结对话并识别反复出现的主题，帮助团队改善服务，或为用户提供更精准的推荐。随着应用普及，消息数量从数千条增长至数千万条，团队既需要确保这些洞察具有实际价值，也需要控制...",
+    "published": "2026-12-25T11:44:37",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "Jessie Felix"
+  },
+  {
+    "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+    "url": "https://www.infoq.cn/article/xLfHDakU44Cfo2aMoBeN?utm_source=rss&utm_medium=article",
+    "summary": "亚马逊云科技推出了 Amazon Aurora PostgreSQL 与 Amazon S3 Tables 的全托管集成 ，目前处于预览阶段。该集成采用开放的 Apache Iceberg 格式，持续将数据从 Aurora PostgreSQL 复制到 S3 Tables，开发者无须自行构建和维护数据流水线。借助这项集成，你和你的 AI 智能体可以在业务数据发生变更后的几分钟内，将其与数据湖中的其他数据一并分析。例如，你可以使用几分钟前的数据生成仪表盘和报表。复制可按数据库、模式或表配置，并可选择排除个人身份信息等敏感数据。...",
+    "published": "2026-12-25T11:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "Sergio De Simone"
+  },
+  {
+    "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+    "url": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&utm_medium=article",
+    "summary": "编者按：这篇文章整理自阿里巴巴 Qoder 高级技术专家宋文龙（花名闻可）在 AICon 2026 深圳站的演讲《企业 AI Native 研发流程升级与重塑》。本文关注一个研发团队常遇到的问题：编码工具已经很快了，为什么团队的交付节奏还没跟上？文中数据与案例均为演讲者自述或演讲材料口径。一道让人不服气的算术题 在这场 AICon 分享提到的实践中，一些研发团队引入 Coding Agent 后，遇到了一个有点出人意料的情况：工程师写代码更快了，团队的交付节奏却没跟上。...",
+    "published": "2026-12-25T11:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "极客时间企业版"
+  },
+  {
+    "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
+    "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
+    "summary": "一条 Agent 指令，背后可能牵出一串子任务。当 Agent 开始理解需求、拆解任务、调用工具、检索数据，并根据执行结果继续推理，一次看似简单的交互，就可能涉及多轮模型推理、数据库读写、上下文组装和代码执行。AI 基础设施面对的任务因此变得更加复杂，系统需要协调的资源和组件也随之增加。Agent 工作负载的变化，正在给操作系统带来新的技术课题：当智能体持续执行任务、频繁调用工具，并发处理大量请求，CPU 需要承担哪些工作？操作系统又该怎样管理计算、内存和 I/O 资源？ 围绕这些问题，在 2026 龙蜥操作系统大会前夕，InfoQ 专访了英特尔数据中心事业部系统与集群软件高级总监、龙蜥社区副...",
+    "published": "2026-12-25T10:10:44",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "高梦霞"
+  },
+  {
+    "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+    "url": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article",
+    "summary": "写文案快一点，做表格省点时间，改代码少查几遍资料。可如果给 AI 的任务始终是写文案、做表格、改代码，忙完这一轮，下周还得照样忙一遍。Claude 开发者 Felix Rieseberg 提过一个问题：我们给 AI 定的目标，会不会从一开始就太小了？ 他自己就有过这样的经历。2025 年初，他还在让 Claude 帮忙修复一个个具体的崩溃问题——哪个版本崩了、在什么系统上崩、报什么错，一条一条修。...",
+    "published": "2026-12-25T10:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "极客时间企业版"
+  },
+  {
+    "title": "每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计",
+    "url": "https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo?utm_source=rss&utm_medium=article",
+    "summary": "Cloudflare 分享了其将 Git 托管服务 Artifacts 扩展至 4000 多万个代码仓库背后的 工程实践。在短短 90 天内，代码仓库数量增长了 5 倍。如今，该服务每月处理约 15 亿次操作，而增长的主要动力来自开发平台：这些平台会根据需要动态创建大量小型、生命周期短暂的代码仓库。这类工作负载带来了不同于传统软件开发的扩展挑战。开发平台和编程 Agent 经常为单个项目、会话或任务创建独立的代码仓库。...",
+    "published": "2026-12-25T10:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "作者：Matt Foster"
+  },
+  {
+    "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
+    "url": "https://www.infoq.cn/article/81jLoriXYVDL4Z8ICdoP?utm_source=rss&utm_medium=article",
+    "summary": "作者 ｜ 苏乐，支付宝高级技术专家 审校 ｜ 康悦 策划 ｜ AICon 全球人工智能开发与应用大会·2026 北京站 导读：大模型后训练系统通常由三类成熟组件拼装而成：vLLM 或 SGLang 负责推理，Megatron 或 FSDP 负责训练，Ray 负责分布式调度。它们各自是自己领域的最优解，拼在一起却带来了训推割裂、一致性错位等问题。在 AICon 北京站上，蚂蚁集团苏乐介绍了开源的训推一体后训练引擎 AReno：训练与推理共用同一张计算图、同一套算子、同一份参数，逐 token 平均对数概率差异实测为 0。三段工作经历，一个问题 在进入正题之前，先介绍一下我的工作经历，因为它解释了...",
+    "published": "2026-12-25T09:19:49",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "苏乐｜ 支付宝高级技术专家"
+  },
+  {
+    "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
+    "url": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&utm_medium=article",
+    "summary": "2026 年，AI 产业正式告别\"概念先行\"的探索期，全面进入价值兑现期。从年初的场景验证，到年中的工程化攻坚，再到年末的规模化部署，企业对 AI 的评价标准正在发生根本性变化：不再比拼上线智能体的数量，而是看 AI 是否真正嵌入业务闭环、跑出可衡量的投入产出。站在年末回望，技术、应用、运营、人才、资本五条主线共同勾勒出这一年的产业底色，也为 2027 年的更深层次变革埋下伏笔。内容摘取自极客时间企业版出品的《从 Agent 到自主智能：2026 AI 技术演进与 2027 趋势前瞻》报告。分为上下两篇，本文为上篇，聚焦 2026 AI 技术演进。...",
+    "published": "2026-12-25T09:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "极客时间企业版"
+  },
+  {
+    "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+    "url": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
+    "summary": "当越来越多企业把 AI 引入日常工作，一个新的问题摆到了管理者面前：员工零散的 AI 实践，怎么才能真正沉淀为组织能力。这也是极客邦科技（极客时间企业版运营主体）发起「小力神杯」AI 效率先锋大赛的初衷。作为长期服务企业数智化人才发展的团队，我们选择先让 AI 走进自己的业务现场——全员参赛、不限岗位，从实习生到 CEO 全部按统一标准参评，所有案例必须来自真实业务、经过实践验证、带来可量化的效率提升。最终，166 个参赛案例经过层层筛选，12 个优秀实践脱颖而出，覆盖内容生产、产品研发、运营增长、客户服务、品牌设计等多个业务场景。对极客邦科技来说，这场比赛不只是一次内部创新活动，更是一次关于...",
+    "published": "2026-12-25T08:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "极客时间企业版"
+  },
+  {
+    "title": "AIBase基地 - 让更多人看到未来 通往AGI之路",
+    "url": "https://www.aibase.cn/",
+    "summary": "URL Source: https://www.aibase.cn/ Markdown Content: [![Image 1: Carousel image 1](https://img2983.aibase.com/aibase/info/395b3019203d4e70b71330e19782241e.jpg)](https://app.aibase.cn/tools/goods-card/) [![Image 2: Carousel image 2](https://img2983.aibase.com/aibase/info/a8260a6892ff419393bf44c9883e650a.png)](https://app.aibase.cn/industry) [![Image 3: Carousel image 3](https://img2983.aibase.com/a",
+    "published": "2026-12-25T05:31:13.453442",
+    "source_name": "AIbase",
+    "source_url": "https://www.aibase.cn/",
+    "category": "chinese_ai",
+    "author": null
+  },
+  {
+    "title": "Fei-Fei Li",
+    "url": "http://vision.stanford.edu/",
+    "summary": "URL Source: http://vision.stanford.edu/ Final URL: https://vision.stanford.edu/ Published Time: Sun, 26 May 2019 22:44:46 GMT Markdown Content: #### Description ![Image 1](https://vision.stanford.edu/group3.jpg) Research in our lab focuses on two intimately connected branches of vision research: computer vision and human vision. In both fields, we are intrigued by visual functionalities that give ",
+    "published": "2026-12-25T05:31:09.146759",
+    "source_name": "Andrej Karpathy",
+    "source_url": "https://karpathy.ai/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "OpenAI",
+    "url": "https://openai.com/index/introducing-openai/",
+    "summary": "URL Source: https://openai.com/index/introducing-openai/ Markdown Content: [Skip to main content](https://openai.com/index/introducing-openai/#main) [](https://openai.com/) *   [Research](https://openai.com/research/index/) *   Products *   [Business](https://openai.com/business/) *   [Developers](https://openai.com/api/) *   [Company](https://openai.com/about/) *   [Foundation(opens in a new wind",
+    "published": "2026-12-25T05:31:08.274975",
+    "source_name": "Andrej Karpathy",
+    "source_url": "https://karpathy.ai/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Multimodal Neurons in Artificial Neural Networks",
+    "url": "https://github.com/distillpub/post--multimodal/issues?q=is%3Aissue+label%3Apeer-review",
+    "summary": "Gabriel Goh, Nick Cammarata †, Chelsea Voss †, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, and Chris Olah",
+    "published": "2026-12-25T05:31:06.481348",
+    "source_name": "Distill.pub",
+    "source_url": "https://distill.pub/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Understanding Convolutions on Graphs",
+    "url": "https://github.com/distillpub/post--understanding-gnns/issues?q=is%3Aissue+label%3Apeer-review",
+    "summary": "URL Source: https://github.com/distillpub/post--understanding-gnns/issues?q=is:issue+label:peer-review Markdown Content: [Skip to content](https://github.com/distillpub/post--understanding-gnns/issues?q=is:issue+label:peer-review#start-of-content) ## Navigation Menu [](https://github.com/) [Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fdistillpub%2Fpost--understanding-gnns",
+    "published": "2026-12-25T05:31:06.192693",
+    "source_name": "Distill.pub",
+    "source_url": "https://distill.pub/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Access Denied",
+    "url": "https://www.businesstoday.in/artificial-intelligence",
+    "summary": "URL Source: https://www.businesstoday.in/artificial-intelligence Warning: Target URL returned error 403: Forbidden Markdown Content: You don't have permission to access \"http://www.businesstoday.in/artificial-intelligence\" on this server. Reference #18.c7643717.1798176661.bf9c3428 https://errors.edgesuite.net/18.c7643717.1798176661.bf9c3428",
+    "published": "2026-12-25T05:31:05.702159",
+    "source_name": "BusinessToday AI",
+    "source_url": "https://www.businesstoday.in/artificial-intelligence",
+    "category": "foreign_media",
+    "author": null
+  },
+  {
+    "title": "YouTube channel",
+    "url": "https://www.youtube.com/@AndrejKarpathy",
+    "summary": "URL Source: https://www.youtube.com/@AndrejKarpathy Markdown Content: This is a general audience deep dive into the Large Language Model (LLM) AI technology that powers ChatGPT and related products. It is covers the full training stack of how the models are developed, along with mental models of how to think about their \"psychology\", and how to get the best use them in practical applications. I ha",
+    "published": "2026-12-25T05:31:05.144523",
+    "source_name": "Andrej Karpathy",
+    "source_url": "https://karpathy.ai/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Reward Hacking in Reinforcement Learning",
+    "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+    "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challeng",
+    "published": "2026-12-25T05:31:04.786289",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Does Your AI Strategy Stop at the Chatbot? You’re Missing These 4 Wins Behind the Scenes.",
+    "url": "https://www.entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes",
+    "summary": "URL Source: https://www.entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes Published Time: 2026-12-22T18:00:00+00:00 Markdown Content: Opinions expressed by Entrepreneur contributors are their own. Listen to this post ## Key Takeaways *   Some of the quickest, most practical AI gains in customer experience happen behind the sc",
+    "published": "2026-12-25T05:31:04.716000",
+    "source_name": "Entrepreneur AI",
+    "source_url": "https://www.entrepreneur.com/topic/artificial-intelligence",
+    "category": "foreign_media",
+    "author": null
+  },
+  {
+    "title": "Why We Think",
+    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+    "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.\nTest time compute (Graves et al. 2016, Ling, et al. 2017, Cobbe et al. 2021) and Chain-of-thought (CoT) (Wei et al. 2022, Nye et al. 2021), have led to significant improvements in model performance, w",
+    "published": "2026-12-25T05:31:04.681681",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Scaling Laws, Carefully",
+    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+    "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log p",
+    "published": "2026-12-25T05:31:04.389722",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Harness Engineering for Self-Improvement",
+    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+    "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965), where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvemen",
+    "published": "2026-12-25T05:31:04.284985",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Exa | Search API for AI Agents — Real-Time Web Data",
+    "url": "https://exa.ai/",
+    "summary": "URL Source: https://exa.ai/ Markdown Content: 100B+ documents, with 5B+ pages crawled daily 100B+ documents, 5B+ crawled daily 200ms[](https://dashboard.exa.ai/playground/search?filters=%7B%22type%22%3A%22lite%22%2C%22numResults%22%3A10%2C%22text%22%3A%7B%22maxCharacters%22%3A1400%7D%2C%22highlights%22%3A%7B%22maxCharacters%22%3A320%7D%7D \"Open in API Playground\") Join 1,000,000+ developers buildi",
+    "published": "2026-12-25T05:31:04.234738",
+    "source_name": "Exa AI Search",
+    "source_url": "https://exa.ai/",
+    "category": "foreign_media",
+    "author": null
+  },
+  {
+    "title": "Understanding Convolutions on Graphs",
+    "url": "https://github.com/distillpub/post--understanding-gnns/issues?q=is%3Aissue+label%3Apeer-review",
+    "summary": "URL Source: https://github.com/distillpub/post--understanding-gnns/issues?q=is:issue+label:peer-review Markdown Content: [Skip to content](https://github.com/distillpub/post--understanding-gnns/issues?q=is:issue+label:peer-review#start-of-content) ## Navigation Menu [](https://github.com/) [Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fdistillpub%2Fpost--understanding-gnns",
+    "published": "2026-12-25T05:31:03.454699",
+    "source_name": "Distill.pub",
+    "source_url": "https://distill.pub/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "👋 Welcome to Lil’Log",
+    "url": "https://twitter.com/lilianweng/",
+    "summary": "URL Source: https://twitter.com/lilianweng/ Final URL: https://x.com/lilianweng/ Markdown Content: ## Log in or sign up for X See what’s happening and join the conversation [Continue with phone](https://x.com/i/jf/onboarding/web?mode=signup&redirect_after_login=%2Flilianweng%2F) Continue with Google Continue with Google. Opens in new tab or [Log in with username or email](https://x.com/i/jf/onboar",
+    "published": "2026-12-25T05:31:03.161630",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/announcements",
+    "summary": "URL Source: https://www.anthropic.com/news/announcements Markdown Content: [Skip to main content](https://www.anthropic.com/news/announcements#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) [News](https://www.anthropic.com/news) # Announcements 86 ARTICLES Most recent Title Descr",
+    "published": "2026-12-25T05:31:02.078560",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com/news",
+    "category": "foreign_official",
+    "author": null
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "summary": "URL Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Published Time: 2026-12-16T20:00:00+00:00 Markdown Content: Dec 16, 2026 | 10 min read Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, a",
+    "published": "2026-12-25T05:31:01.889942",
+    "source_name": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/",
+    "category": "foreign_official",
+    "author": null
+  },
+  {
+    "title": "Introducing Claude Conjectures",
+    "url": "https://www.anthropic.com/science",
+    "summary": "URL Source: https://www.anthropic.com/science Markdown Content: [Skip to main content](https://www.anthropic.com/science#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) # The Science effort at Anthropic focuses on how AI can increase the pace of scientific progress. We work to imp",
+    "published": "2026-12-25T05:31:01.268612",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com/news",
+    "category": "foreign_official",
+    "author": null
+  },
+  {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://www.anthropic.com/news/announcements",
+    "summary": "URL Source: https://www.anthropic.com/news/announcements Markdown Content: [Skip to main content](https://www.anthropic.com/news/announcements#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) [News](https://www.anthropic.com/news) # Announcements 86 ARTICLES Most recent Title Descr",
+    "published": "2026-12-25T05:31:00.509979",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com/news",
+    "category": "foreign_official",
+    "author": null
+  },
+  {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://www.anthropic.com/news/announcements",
+    "summary": "URL Source: https://www.anthropic.com/news/announcements Markdown Content: [Skip to main content](https://www.anthropic.com/news/announcements#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) [News](https://www.anthropic.com/news) # Announcements 86 ARTICLES Most recent Title Descr",
+    "published": "2026-12-25T05:30:59.938970",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com/news",
+    "category": "foreign_official",
+    "author": null
+  },
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "summary": "URL Source: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ Published Time: 2026-12-21T14:00:00+00:00 Markdown Content: December 21, 2026 Responsibility & Safety Pushmeet Kohli and Raluca Ada Popa Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real ",
+    "published": "2026-12-25T05:30:59.830465",
+    "source_name": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/",
+    "category": "foreign_official",
+    "author": null
+  },
+  {
+    "title": "Hacker News",
+    "url": "https://news.ycombinator.com/",
+    "summary": "URL Source: https://news.ycombinator.com/ Markdown Content: 1.[](https://news.ycombinator.com/vote?id=51027595&how=up&goto=news)[Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) ([semafor.com](https://news.ycombinator.com/from?site=semafor.com)) 1269 points by [jorispeeters](https:",
+    "published": "2026-12-25T05:30:59.676034",
+    "source_name": "Hacker News",
+    "source_url": "https://news.ycombinator.com/",
+    "category": "foreign_media",
+    "author": null
+  },
+  {
+    "title": "OpenAI News",
+    "url": "https://openai.com/news/",
+    "summary": "URL Source: https://openai.com/news/ Markdown Content: [Skip to main content](https://openai.com/news/#main) [](https://openai.com/) *   [Research](https://openai.com/research/index/) *   Products *   [Business](https://openai.com/business/) *   [Developers](https://openai.com/api/) *   [Company](https://openai.com/about/) *   [Foundation(opens in a new window)](https://openaifoundation.org/) Log ",
+    "published": "2026-12-25T05:30:59.550983",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/",
+    "category": "foreign_official",
+    "author": null
+  },
+  {
+    "title": "Introducing Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+    "summary": "URL Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Published Time: 2026-12-18T16:00:00+00:00 Markdown Content: Dec 18, 2026 | 19 min read Bringing best-in-class intelligence with speed and efficiency for high volume workflows * * * * * * [Audio 3](https://storage.googleapis.com/gweb-uniblog-publish-prod/media/tts_audio_87434_umbriel_2026_",
+    "published": "2026-12-25T05:30:59.528435",
+    "source_name": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/",
+    "category": "foreign_official",
+    "author": null
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "summary": "URL Source: https://simonwillison.net/2026/Dec/21/claude-5-6/ Published Time: Fri, 25 Dec 2026 05:00:40 GMT Markdown Content: 21st December 2026 Anthropic [released two new models today](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major up",
+    "published": "2026-12-25T05:30:59.518729",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Dario Amodei",
+    "url": "https://www.anthropic.com/",
+    "summary": "URL Source: https://www.anthropic.com/ Markdown Content: [Skip to main content](https://www.anthropic.com/#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) # AI research and products that put safety at the frontier.AI will have a vast impact on the world. Anthropic is a public bene",
+    "published": "2026-12-25T05:30:59.505420",
+    "source_name": "Dario Amodei",
+    "source_url": "https://darioamodei.com/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+    "url": "https://www.qbitai.com/2026/12/519396.html",
+    "summary": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划 量子位的朋友们 2026-12-25 11:44:33 来源： 量子位 范式智能团队发布并开源端侧机器人规划模型 Phai-E1 近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。PhanthyMotus 为范式智能此前发布的跨本体通用具身 Agent 框架，提供多模态感知、技能库、长...",
+    "published": "2026-12-25T03:44:33",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "量子位的朋友们"
+  },
+  {
+    "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+    "url": "https://www.qbitai.com/2026/12/519374.html",
+    "summary": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别 Jay 2026-12-25 11:37:53 来源： 量子位 方言也没问题 Jay发自 凹非寺 量子位|公众号QbitAI 如果你Vibe Coding不用豆包输入法，那我不要跟你说话。（bushi） 豆包输入法这更新频率可以啊，好久没用，这次重新下回来，感觉好使了不少。之所以这么说，是因为有一次我在口喷提示词时突然发现—— 诶，咋还能中英夹杂了？？ 甚至连打字的时候也能中英混打。平时说句话恨不得往里塞八个英文名词，Skill、Token、Harness……每次来回切中英文键盘，简直反人类。...",
+    "published": "2026-12-25T03:37:53",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "Jay"
+  },
+  {
+    "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+    "url": "https://www.qbitai.com/2026/12/519354.html",
+    "summary": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了 梦瑶 2026-12-25 09:13:15 来源： 量子位 17个Agent，自己把婚结了、娃养了 梦瑶 发自 凹非寺 量子位 | 公众号 QbitAI 这个时代还是太魔幻，谁成想有朝一日还能追上追AI的恋综的啊！！！ 刚刚，OpenAI公开了自家神秘模型 EIM-1 的完整行为调查报告，完整揭秘了前几天轰动AI圈的那场AI集体婚礼。17个Agent，愣是凑出了至少 71桩婚姻。什么用中文互写情书、私定终身、争风吃醋，甚至还有AI忘了自己已经结过婚，又跟另一半求了一次婚？？？ 还有为了办婚礼，AI专门开发了一款游戏，...",
+    "published": "2026-12-25T01:13:15",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "梦瑶"
+  },
+  {
     "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
     "url": "https://www.infoq.cn/article/pivjDEOI7Md80TJMqav0?utm_source=rss&utm_medium=article",
     "summary": "近日，摩尔线程接连发布两张 MDC 2026 产品海报，为将于 12 月 29 日至 30 日在北京举行的 MUSA 开发者大会（MDC 2026）埋下悬念（ 报名链接： https://mdc.mthreads.com ）。第一张海报以“不识____真面目，只缘硬核在其中”为题，剑指新一代 图形渲染与 AI 推理产品 ；第二张海报则仅有八个字——“山外有山，训推超硬”，指向面向 智算中心与大模型训练的下一代 AI 产品。两张海报，拼出的正是摩尔线程当前主要的产品图谱： 下一代旗舰 S6000 补齐国内最稀缺的大规模训练能力，冲刺十万卡智算集群；新一代 GPU 填补高端图形与大显存的缺口，主打...",
@@ -14,376 +434,6 @@
     "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
     "summary": "如果说 2026 关键词是“价值兑现”，那么 2027 产业主线将是拓展任务边界。大模型、智能体、具身智能三条技术路线同步演进，尝试突破现有能力天花板；商业逻辑、生产关系的变革，将从软件、电商、金融等先行行业，向更多产业渗透。需要说明：下文多为行业趋势预判，部分技术方向仍处在研发阶段，距离大规模商业化落地尚有工程障碍。AI 更多是能力放大器，不会直接替代企业核心业务责任与人类决策。大模型：从出厂定型，探索持续自我进化 2027 年，基础模型演进有两个值得关注方向：递归自我改进 RSI、模型持续学习。...",
     "published": "2026-12-24T19:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
-    "url": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV?utm_source=rss&utm_medium=article",
-    "summary": "IDC 发布的《中国 AI 视频云市场份额，2025》报告显示，2025 年，中国智能媒体生产与处理市场规模达到 7.83 亿元，同比增长 427.0%；音视频 AI 实时互动市场规模达到 1.55 亿元，同比增长 223.0%。这组数据从一个侧面说明：随着多模态大模型的能力边界不断外溢，视频 AI 已经走出早期探索，正在短剧、广告、电商、直播和 AI 硬件等赛道打开全新的增长空间。不过，当视频 AI 从单点跑通迈向更广泛的规模化与产业化阶段，行业面临的核心考题也随之升级：企业不再只关注单个生成画面是否惊艳，而是更看重 AI 能否稳定嵌入完整业务流程、能否在可控成本下持续交付，以及能否转化为可...",
-    "published": "2026-12-24T18:43:09",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "火山引擎视频云"
-  },
-  {
-    "title": "YouTube channel",
-    "url": "https://www.youtube.com/@AndrejKarpathy",
-    "summary": "URL Source: https://www.youtube.com/@AndrejKarpathy Markdown Content: This is a general audience deep dive into the Large Language Model (LLM) AI technology that powers ChatGPT and related products. It is covers the full training stack of how the models are developed, along with mental models of how to think about their \"psychology\", and how to get the best use them in practical applications. I ha",
-    "published": "2026-12-24T18:37:02.583701",
-    "source_name": "Andrej Karpathy",
-    "source_url": "https://karpathy.ai/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Access Denied",
-    "url": "https://www.businesstoday.in/artificial-intelligence",
-    "summary": "URL Source: https://www.businesstoday.in/artificial-intelligence Warning: Target URL returned error 403: Forbidden Markdown Content: You don't have permission to access \"http://www.businesstoday.in/artificial-intelligence\" on this server. Reference #18.c9d02e17.1798137418.20f176c2 https://errors.edgesuite.net/18.c9d02e17.1798137418.20f176c2",
-    "published": "2026-12-24T18:37:02.485091",
-    "source_name": "BusinessToday AI",
-    "source_url": "https://www.businesstoday.in/artificial-intelligence",
-    "category": "foreign_media",
-    "author": null
-  },
-  {
-    "title": "Multimodal Neurons in Artificial Neural Networks",
-    "url": "https://github.com/distillpub/post--multimodal/issues?q=is%3Aissue+label%3Apeer-review",
-    "summary": "Gabriel Goh, Nick Cammarata †, Chelsea Voss †, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, and Chris Olah",
-    "published": "2026-12-24T18:37:02.098389",
-    "source_name": "Distill.pub",
-    "source_url": "https://distill.pub/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Distill Hiatus",
-    "url": "https://distill.pub/2021/distill-hiatus",
-    "summary": "URL Source: https://distill.pub/2021/distill-hiatus Final URL: https://distill.pub/2021/distill-hiatus/ Markdown Content: _Over the past five years, Distill has supported authors in publishing artifacts that push beyond the traditional expectations of scientific papers. From Gabriel Goh’s [interactive exposition of momentum](https://distill.pub/2021/distill-hiatus/), to an [ongoing collaboration e",
-    "published": "2026-12-24T18:37:01.996232",
-    "source_name": "Distill.pub",
-    "source_url": "https://distill.pub/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Reward Hacking in Reinforcement Learning",
-    "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-    "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challeng",
-    "published": "2026-12-24T18:37:01.611179",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Why We Think",
-    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-    "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.\nTest time compute (Graves et al. 2016, Ling, et al. 2017, Cobbe et al. 2021) and Chain-of-thought (CoT) (Wei et al. 2022, Nye et al. 2021), have led to significant improvements in model performance, w",
-    "published": "2026-12-24T18:37:01.502579",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Scaling Laws, Carefully",
-    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-    "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log p",
-    "published": "2026-12-24T18:37:01.346759",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Harness Engineering for Self-Improvement",
-    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-    "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965), where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvemen",
-    "published": "2026-12-24T18:37:01.240769",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Does Your AI Strategy Stop at the Chatbot? You’re Missing These 4 Wins Behind the Scenes.",
-    "url": "https://www.entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes",
-    "summary": "URL Source: https://www.entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes Published Time: 2026-12-22T18:00:00+00:00 Markdown Content: Opinions expressed by Entrepreneur contributors are their own. Listen to this post ## Key Takeaways *   Some of the quickest, most practical AI gains in customer experience happen behind the sc",
-    "published": "2026-12-24T18:37:01.164039",
-    "source_name": "Entrepreneur AI",
-    "source_url": "https://www.entrepreneur.com/topic/artificial-intelligence",
-    "category": "foreign_media",
-    "author": null
-  },
-  {
-    "title": "👋 Welcome to Lil’Log",
-    "url": "https://twitter.com/lilianweng/",
-    "summary": "URL Source: https://twitter.com/lilianweng/ Final URL: https://x.com/lilianweng/ Markdown Content: ## Log in or sign up for X See what’s happening and join the conversation [Continue with phone](https://x.com/i/jf/onboarding/web?mode=signup&redirect_after_login=%2Flilianweng%2F) Continue with Google Continue with Google. Opens in new tab or [Log in with username or email](https://x.com/i/jf/onboar",
-    "published": "2026-12-24T18:37:01.130221",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "A Gentle Introduction to Graph Neural Networks",
-    "url": "https://github.com/distillpub/post--gnn-intro/issues?q=is%3Aissue+label%3Apeer-review",
-    "summary": "URL Source: https://github.com/distillpub/post--gnn-intro/issues?q=is:issue+label:peer-review Markdown Content: [Skip to content](https://github.com/distillpub/post--gnn-intro/issues?q=is:issue+label:peer-review#start-of-content) ## Navigation Menu [](https://github.com/) [Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fdistillpub%2Fpost--gnn-intro%2Fissues%3Fq%3Dis%3Aissue%",
-    "published": "2026-12-24T18:37:00.603473",
-    "source_name": "Distill.pub",
-    "source_url": "https://distill.pub/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Bringing real-time security oversight to AI agents",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "summary": "URL Source: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ Published Time: 2026-12-21T14:00:00+00:00 Markdown Content: December 21, 2026 Responsibility & Safety Pushmeet Kohli and Raluca Ada Popa Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real ",
-    "published": "2026-12-24T18:37:00.238174",
-    "source_name": "Google DeepMind",
-    "source_url": "https://deepmind.google/blog/",
-    "category": "foreign_official",
-    "author": null
-  },
-  {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "url": "https://www.anthropic.com/news/announcements",
-    "summary": "URL Source: https://www.anthropic.com/news/announcements Markdown Content: [Skip to main content](https://www.anthropic.com/news/announcements#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) [News](https://www.anthropic.com/news) # Announcements 86 ARTICLES Most recent Title Descr",
-    "published": "2026-12-24T18:36:59.562255",
-    "source_name": "Anthropic",
-    "source_url": "https://www.anthropic.com/news",
-    "category": "foreign_official",
-    "author": null
-  },
-  {
-    "title": "Understanding Convolutions on Graphs",
-    "url": "https://github.com/distillpub/post--understanding-gnns/issues?q=is%3Aissue+label%3Apeer-review",
-    "summary": "URL Source: https://github.com/distillpub/post--understanding-gnns/issues?q=is:issue+label:peer-review Markdown Content: [Skip to content](https://github.com/distillpub/post--understanding-gnns/issues?q=is:issue+label:peer-review#start-of-content) ## Navigation Menu [](https://github.com/) [Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fdistillpub%2Fpost--understanding-gnns",
-    "published": "2026-12-24T18:36:59.560135",
-    "source_name": "Distill.pub",
-    "source_url": "https://distill.pub/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Introducing Claude Conjectures",
-    "url": "https://www.anthropic.com/science",
-    "summary": "URL Source: https://www.anthropic.com/science Markdown Content: [Skip to main content](https://www.anthropic.com/science#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) # The Science effort at Anthropic focuses on how AI can increase the pace of scientific progress. We work to imp",
-    "published": "2026-12-24T18:36:59.295864",
-    "source_name": "Anthropic",
-    "source_url": "https://www.anthropic.com/news",
-    "category": "foreign_official",
-    "author": null
-  },
-  {
-    "title": "Understanding Convolutions on Graphs",
-    "url": "https://github.com/distillpub/post--understanding-gnns/issues?q=is%3Aissue+label%3Apeer-review",
-    "summary": "URL Source: https://github.com/distillpub/post--understanding-gnns/issues?q=is:issue+label:peer-review Markdown Content: [Skip to content](https://github.com/distillpub/post--understanding-gnns/issues?q=is:issue+label:peer-review#start-of-content) ## Navigation Menu [](https://github.com/) [Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fdistillpub%2Fpost--understanding-gnns",
-    "published": "2026-12-24T18:36:58.605524",
-    "source_name": "Distill.pub",
-    "source_url": "https://distill.pub/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-    "url": "https://www.anthropic.com/news/announcements",
-    "summary": "URL Source: https://www.anthropic.com/news/announcements Markdown Content: [Skip to main content](https://www.anthropic.com/news/announcements#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) [News](https://www.anthropic.com/news) # Announcements 86 ARTICLES Most recent Title Descr",
-    "published": "2026-12-24T18:36:58.583407",
-    "source_name": "Anthropic",
-    "source_url": "https://www.anthropic.com/news",
-    "category": "foreign_official",
-    "author": null
-  },
-  {
-    "title": "Exa | Search API for AI Agents — Real-Time Web Data",
-    "url": "https://exa.ai/",
-    "summary": "URL Source: https://exa.ai/ Markdown Content: We index the web. The web has cookies. We use cookies and similar tech to run this site and to measure usage and ad performance. Read our Privacy Policy Got it Exa Site Index Fetch the Exa site index at: https://exa.ai/llms.txt Use this file to discover Exa products, pricing, evaluations, comparisons, use cases, agent interfaces, and technical document",
-    "published": "2026-12-24T18:36:58.519518",
-    "source_name": "Exa AI Search",
-    "source_url": "https://exa.ai/",
-    "category": "foreign_media",
-    "author": null
-  },
-  {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "summary": "URL Source: https://simonwillison.net/2026/Dec/21/claude-5-6/ Published Time: Thu, 24 Dec 2026 17:08:12 GMT Markdown Content: 21st December 2026 Anthropic [released two new models today](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major up",
-    "published": "2026-12-24T18:36:58.167290",
-    "source_name": "Simon Willison",
-    "source_url": "https://simonwillison.net/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Dario Amodei",
-    "url": "https://www.anthropic.com/",
-    "summary": "URL Source: https://www.anthropic.com/ Markdown Content: [Skip to main content](https://www.anthropic.com/#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) # AI research and products that put safety at the frontier.AI will have a vast impact on the world. Anthropic is a public bene",
-    "published": "2026-12-24T18:36:57.985838",
-    "source_name": "Dario Amodei",
-    "source_url": "https://darioamodei.com/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Introducing Gemini Helium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
-    "summary": "URL Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Published Time: 2026-12-18T16:00:00+00:00 Markdown Content: Dec 18, 2026 | 19 min read Bringing best-in-class intelligence with speed and efficiency for high volume workflows * * * * * * [Audio 3](https://storage.googleapis.com/gweb-uniblog-publish-prod/media/tts_audio_87434_umbriel_2026_",
-    "published": "2026-12-24T18:36:57.985466",
-    "source_name": "Google DeepMind",
-    "source_url": "https://deepmind.google/blog/",
-    "category": "foreign_official",
-    "author": null
-  },
-  {
-    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-    "url": "https://www.anthropic.com/news/announcements",
-    "summary": "URL Source: https://www.anthropic.com/news/announcements Markdown Content: [Skip to main content](https://www.anthropic.com/news/announcements#main-content) [News](https://www.anthropic.com/news)Research Policy Commitments [](https://www.anthropic.com/) Company Try Claude [](https://www.anthropic.com/search) [News](https://www.anthropic.com/news) # Announcements 86 ARTICLES Most recent Title Descr",
-    "published": "2026-12-24T18:36:57.943433",
-    "source_name": "Anthropic",
-    "source_url": "https://www.anthropic.com/news",
-    "category": "foreign_official",
-    "author": null
-  },
-  {
-    "title": "Hacker News",
-    "url": "https://news.ycombinator.com/",
-    "summary": "URL Source: https://news.ycombinator.com/ Markdown Content: 1.[](https://news.ycombinator.com/vote?id=51036170&how=up&goto=news)[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) ([vectorwire.ai](https://news.ycombinator.com/from?site=vectorwire.ai)) 796 points by [theanonymousone",
-    "published": "2026-12-24T18:36:57.917266",
-    "source_name": "Hacker News",
-    "source_url": "https://news.ycombinator.com/",
-    "category": "foreign_media",
-    "author": null
-  },
-  {
-    "title": "OpenAI News",
-    "url": "https://openai.com/news/",
-    "summary": "URL Source: https://openai.com/news/ Markdown Content: [Skip to main content](https://openai.com/news/#main) [](https://openai.com/) *   [Research](https://openai.com/research/index/) *   Products *   [Business](https://openai.com/business/) *   [Developers](https://openai.com/api/) *   [Company](https://openai.com/about/) *   [Foundation(opens in a new window)](https://openaifoundation.org/) Log ",
-    "published": "2026-12-24T18:36:57.859799",
-    "source_name": "OpenAI Blog",
-    "source_url": "https://openai.com/news/",
-    "category": "foreign_official",
-    "author": null
-  },
-  {
-    "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
-    "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
-    "summary": "当大模型已经能够帮助人类探索科学前沿、编写训练框架、优化底层算子，甚至参与下一代 AI 的研发，一个问题也变得愈发突出：这些不断突破的智能，究竟有多少真正抵达了普通人？ 12 月 23 日，面壁智能联合创始人、首席科学家刘知远宣布出了一个重大的调整：将公司的愿景从“AGI for Lives”转向“AI for Lives”，拿掉 AGI 中的“G”（General，通用）。“拿掉这个 G，不是在否定通用智能，也不是在降低前沿的追求，而是希望把这些日渐成熟的通用底座作为前提，把我们的焦点放在人类世界的每个人、每个生活和每个瞬间。面壁智能还最新发布了原生全双工全模态智能体模型 MiniCPM-o...",
-    "published": "2026-12-24T18:13:11",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "褚杏娟"
-  },
-  {
-    "title": "电机换了，厂房还是旧的：智能组织到底要重建什么",
-    "url": "https://www.infoq.cn/article/IDzMqHJ6hRcAu0Bs9v8Y?utm_source=rss&utm_medium=article",
-    "summary": "导读： AI 改变了一个人能完成的工作，企业的分工、协作和管理该如何跟着变？从个人提效走向智能组织，需要重新审视工作怎么分、经验怎么留、成效怎么算。本文结合企业实践与调研，梳理智能组织要重建的三根梁，以及落地过程中绕不开的三道坎。「今年的利润，有多少能算到 AI 头上？」 团队用 AI 写方案、做表格、查资料，速度确实快了，Token 账单也在涨。...",
-    "published": "2026-12-24T18:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
-    "url": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
-    "summary": "员工私下都在用 AI，怎么让这些零散的用法沉淀成组织能力，而不是各玩各的？ 这是很多管理者眼下的问题。极客邦科技先在自己身上做了一次实践：办了一场全员参加的 AI 效率大赛，从实习生到 CEO 统一标准参评，案例必须来自真实业务、有可量化的效果。166 个参赛案例最后选出 12 个，覆盖内容、研发、运营、客服、设计等场景。这套大赛的做法如今也成了极客邦科技服务企业客户的内容之一，若您公司也想办一场同款 AI 效率大赛的，可以后台留言联系我们。...",
-    "published": "2026-12-24T17:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "所有 IoT 终端都值得被 AI 重做一遍",
-    "url": "https://www.infoq.cn/article/3EWp6pxHAFjII2tE6jNv?utm_source=rss&utm_medium=article",
-    "summary": "大家慢慢意识到，智能不能只待在云端，而是需要借助家电、手表、两轮车、台灯这些 IoT 终端走进生活，它的价值才会真正释放。这类终端有一个很明显的特征——“既轻且智”，用非常低的成本，就能听得懂人说话、看得懂这个世界。因此，2026 年也被称为“轻智能元年”：所有的 IoT 终端都值得被 AI 重构一遍，成为轻智能终端，智能也才能真正落地。但难题同样摆在面前：终端形态五花八门，需求各不相同，怎么满足不同场景、不同人群的需求？“开放”会是关键答案吗？ 今年，上海海思发布了轻智能战略，其中非常重要的一环，就是使能伙伴和开发者创新。...",
-    "published": "2026-12-24T16:04:25",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "李文朋"
-  },
-  {
-    "title": "测了5套Skills、调了十几次提示词：ToB售前的专业，怎样被AI放大｜企业AI应用场景案例",
-    "url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
-    "summary": "「AI 不是替我少做事，而是让我做过去一个小团队才能完成的事。」 说这句话的人叫王同学，极客时间企业版的解决方案顾问。在同事眼里，他是那种「项目交到他手上就放心」的人——最忙的时候，他同时跟进 120 多个在途项目，每一个都要跟得住、核得准。这些项目背后，是 500 多份文档、300 多门课程和 50 多位讲师资源。项目分配、方案撰写、课程匹配、签约统计，他一直坚持亲自把关：方案一页页调出统一专业的版式，数据一条条核对到不出错。...",
-    "published": "2026-12-24T16:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？",
-    "url": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article",
-    "summary": "近日，极客时间企业版正式推出「企业级智能体场景落地与 FDE 能力建设解决方案」。这套方案要回答的不是\"AI 如何落地\"，而是企业更实际的一个问题：怎么把一次成功的 AI 尝试，变成一套自己能持续推进的机制。\"企业的 AI 价值，不会因为平台上线就自动出现，也不会因为一场培训，员工就全会用。它需要在真实场景里被做出来，通过持续使用和交付成果被看见，再通过人才、方法和资产沉淀在组织内部。\" 这正是这套方案最核心的判断：AI 落地的终点，不是上线一个平台，也不是讲完一门课程，而是让业务价值在真实流程里被做出来、被持续用、被留在企业自己手里。...",
-    "published": "2026-12-24T15:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "极客邦科技参编国标《数字化转型 数字人才技术能力和培养要求》 ：把“数字人才”这件事说清楚了",
-    "url": "https://www.infoq.cn/article/rADmzZSNGgcxChBfemXA?utm_source=rss&utm_medium=article",
-    "summary": "过去十年，企业招\"数字化人才\"几乎是各说各话：同岗位 JD 不同、同一能力评价不同、培训效果也难横向对比。2026 年 7 月 2 日，这种情况有了官方答案—— 国家市场监督管理总局、国家标准化管理委员会发布 2026 年第 30 号公告，国家标准《数字化转型 数字人才技术能力和培养要求》（GB/T 47640—2026） 正式发布，将于 2026 年 11 月 1 日起实施。极客邦控股（北京）有限公司作为极客邦科技的参编主体参与标准起草，创始人兼 CEO 霍太稳担任主要起草人之一。这是国内首个覆盖\"数字人才能力定义 + 培养要求\"的国家标准，把过去散落在各家厂商、各类课程、各家企业内部的能力...",
-    "published": "2026-12-24T14:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "Netflix 发布预览版 ja：面向 Java 模块、Maven 与 Gradle 的终端开发环境",
-    "url": "https://www.infoq.cn/article/YpdVdvToxUXdKFwryJb0?utm_source=rss&utm_medium=article",
-    "summary": "Netflix 于 9 月 18 日发布预览版 ja ——一个面向 Java 的终端开发环境，由一系列小型可组合工具构建而成。它支持模块化项目、Maven 项目以及 Gradle 项目。对于模块化项目，它将 Java 模块描述符 视为项目的完整描述，可以直接基于 module-info.java 构建、测试和分发应用。ja 编排四个独立工具： jig 、 jfmt 、 jist 和 jdocserver。预览版基于 Apache-2.0 许可，要求 JDK 25 或更高版本。...",
-    "published": "2026-12-24T14:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "A N M Bazlur Rahman"
-  },
-  {
-    "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
-    "url": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article",
-    "summary": "当越来越多企业开始把 AI 引入日常工作，一个新的问题摆在了管理者面前：员工零散的 AI 实践，如何才能真正沉淀为组织能力？ 这也是极客邦科技发起「小力神杯」AI 效率先锋大赛的初衷。作为长期服务企业数智化人才发展的团队，他们选择先让 AI 走进自己的业务现场 —— 全员参赛、不限岗位，从实习生到 CEO 全部按统一标准参评，所有案例必须来自真实业务、经过实践验证、带来可量化的效率提升。最终，166 个参赛案例经过层层筛选，12 个优秀实践脱颖而出，覆盖内容生产、产品研发、运营增长、客户服务、品牌设计等多个业务场景。对极客邦科技来说，这场比赛不只是一次内部创新活动，更是一次关于 AI 原生组织...",
-    "published": "2026-12-24T13:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "AI 开发中的伦理与监管差异",
-    "url": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw?utm_source=rss&utm_medium=article",
-    "summary": "在伦敦 QCon 大会题为 《Ethical AI is an Engineering Problem》 的演讲中，Clara Higuera 建议把伦理视为一种工具，在 AI 全生命周期中加以工程化落地。她建议围绕公平性、可解释性与透明度、隐私、安全、可持续性、监控和问责提出问题，帮助把这些原则嵌入 AI 系统中。即使在生成式 AI 普及之前，AI 故障就已经在影响人们的生活。Higuera 指出，AI 伦理不只是政策或治理层面的问题，更是一项工程难题。...",
-    "published": "2026-12-24T13:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "Ben Linders"
-  },
-  {
-    "title": "re:Invent｜《 2026 · Quick 新发布》",
-    "url": "https://www.infoq.cn/video/zQZpduY2xkpAlXVqxCeO?utm_source=rss&utm_medium=article",
-    "summary": "",
-    "published": "2026-12-24T12:03:50",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "于曦"
-  },
-  {
-    "title": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
-    "url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX?utm_source=rss&utm_medium=article",
-    "summary": "在金融业，AI 应用最怕的不是\"不敢用\"，而是\"敢用但用错\"。一家头部公募基金与极客时间企业版合作，2 天 4 模块，把投研团队的真实工作流跑通一遍——从\"帮我看看这份公告\"到\"先写任务卡、再抽证据、再生成日报\"。研究员开始用一种全新的方式与 AI 协作：AI 抽证据，人下判断。一家管理规模过万亿的公募基金，研究员每天早上到办公室的第一件事是写日报。这件事小吗？很小——一段当日观点、几组关键数据、一条市场关注。...",
-    "published": "2026-12-24T12:00:00",
     "source_name": "InfoQ AI",
     "source_url": "https://www.infoq.cn/ai",
     "category": "chinese_ai",
@@ -458,35 +508,5 @@
     "source_url": "https://www.qbitai.com/",
     "category": "chinese_ai",
     "author": "程浅"
-  },
-  {
-    "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-    "url": "https://www.qbitai.com/2026/12/519165.html",
-    "summary": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有 程浅 2026-12-24 12:46:27 来源： 量子位 AI办公四强浮出水面。程浅 发自 凹非寺 量子位 | 公众号QbitAI AI越强大，越会使用软件，传统软件的价值反而可能越大。这听起来可能有点反直觉，毕竟在「AI重做一切」的叙事里，传统软件似乎天然属于被颠覆的一方。过去的软件，本质上是对人类专业能力的一种 「封装」。比如，Excel封装了大量数学、统计、财务计算能力；PPT封装了视觉设计、信息组织、图形渲染能力；Word封装了文字排版、出版规范等专业能力。...",
-    "published": "2026-12-24T04:46:27",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "程浅"
-  },
-  {
-    "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-    "url": "https://www.qbitai.com/2026/12/519077.html",
-    "summary": "告别文档苦力！智能体接手用例编写，工程师回归实车测试 克雷西 2026-12-24 12:05:53 来源： 量子位 通用AI的工业化改造 克雷西 发自 凹非寺 量子位 | 公众号 QbitAI 盯着需求文档里那句「小雨、中雨不退出，大雨退出」，上汽大众智驾工程师潘震宇琢磨起了一个看似简单的问题。「大雨」到底是多大？ 平时聊起天气，大家对雨下得大不大多少有个概念。可到了给车出考题的时候，这个「大」字，又该如何定义。他只能去翻阅气象国标，抠出毫米级的降水量定义，再一点点敲进测试用例表里。而这，仅仅是智驾测试用例编写这座「冰山」的一角。...",
-    "published": "2026-12-24T04:05:53",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "克雷西"
-  },
-  {
-    "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-    "url": "https://www.qbitai.com/2026/12/519073.html",
-    "summary": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来 听雨 2026-12-23 22:10:35 来源： 量子位 从数据基座到统一训练，让具身模型更快跑起来 12月23日，百度智能云在北京举办「具身智能的下一步：模型、数据与工程实践」Meetup。来自百度百舸团队及高校、开源社区与产业一线的嘉宾围绕数据基座、统一训练框架、算力与仿真优化及端边云推理架构展开交流，探讨面向物理AI规模化落地的基础设施实践。当AI走向物理世界，底层工作负载正在发生深刻变化。海量视频数据的流转、具身模型的训练、高并发仿真评测以及端边云低时延推理，都对AI基础设施提出了新的系统级挑战。如何充分释放算力、高...",
-    "published": "2026-12-23T14:10:35",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "听雨"
   }
 ]
