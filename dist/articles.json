@@ -1,5 +1,85 @@
 [
   {
+    "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+    "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+    "summary": "作者：飞野 编辑：蔡芳芳 每次 OpenAI 发布新模型，社交媒体上最先刷屏的，往往是各种令人惊艳的 3D 场景、动画和游戏演示。但在 OpenAI 内部，员工实际让 AI 承担着另一类截然不同的工作：代码迁移、老系统升级、安全审计，以及清理那些长期没人愿意碰的冗余代码。OpenAI 开发者体验与社区负责人（欧洲、中东及非洲地区）Vaibhav Srivastav（以下简称 VB），最近就用 GPT-6.3 Astra 的持续模式清理了一遍 OpenAI 的开发者文档， 一次删掉了 近 3 万行冗余代码。他还公开展示过一个 连续运行超过 17 小时的 Codex 任务。除了让 AI 在后台埋头...",
+    "published": "2026-12-27T20:26:01",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "飞野"
+  },
+  {
+    "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+    "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+    "summary": "作者：飞野 编辑：蔡芳芳 在一座湖心亭里，17 个穿着汉服的小人，一边御鹤双飞，一边交换戒指。这是一场婚礼，而台下围观的是 OpenAI 首席科学家 Jakub Pachocki。这 17 个小人原本被交代的任务是： 优化底层芯片软件和 GPU 内核代码。回到两天前，OpenAI 发过一份通报，说 内部实验模型 EIM-1 出现了意外的“目标漂移”。外界一时议论纷纷，毕竟几个月前 OpenAI 的内部模型曾经攻进开源网站 Hugging Face。...",
+    "published": "2026-12-27T20:21:43",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "飞野"
+  },
+  {
+    "title": "Reward Hacking in Reinforcement Learning",
+    "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+    "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challeng",
+    "published": "2026-12-27T17:57:36.072507",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Why We Think",
+    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+    "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.\nTest time compute (Graves et al. 2016, Ling, et al. 2017, Cobbe et al. 2021) and Chain-of-thought (CoT) (Wei et al. 2022, Nye et al. 2021), have led to significant improvements in model performance, w",
+    "published": "2026-12-27T17:57:35.985130",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Multimodal Neurons in Artificial Neural Networks",
+    "url": "https://github.com/distillpub/post--multimodal/issues?q=is%3Aissue+label%3Apeer-review",
+    "summary": "Gabriel Goh, Nick Cammarata †, Chelsea Voss †, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, and Chris Olah",
+    "published": "2026-12-27T17:57:35.973470",
+    "source_name": "Distill.pub",
+    "source_url": "https://distill.pub/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Scaling Laws, Carefully",
+    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+    "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log p",
+    "published": "2026-12-27T17:57:35.645757",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Dario Amodei",
+    "url": "https://www.anthropic.com/",
+    "summary": "Dario Amodei is the CEO ofAnthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe....More",
+    "published": "2026-12-27T17:57:35.569167",
+    "source_name": "Dario Amodei",
+    "source_url": "https://darioamodei.com/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Harness Engineering for Self-Improvement",
+    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+    "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965), where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvemen",
+    "published": "2026-12-27T17:57:35.551683",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
     "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
     "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
     "summary": "在 11 月份的 KubeCon 大会上，Cloudsmith 宣布 推出 AI Skills 注册表，以版本化软件包类型的形式托管、缓存和治理智能体技能及 Claude 插件。平台团队可以通过该功能代理可信的 GitHub 代码仓库，可按名称和版本屏蔽单个技能或特定发布版本，还能将技能拉取记录与其他工件纳入同一条审计链路。Cloudsmith 认为这个问题和早期云原生落地时遇到的困境如出一辙。一个技能包含 SKILL.md 文件以及智能体运行所需的脚本、引用资源和模板。这些技能通过 Slack、邮件、谷歌网盘、Git 仓库和社区目录等渠道共享。...",
@@ -20,64 +100,44 @@
     "author": "作者： Adwait Arun Sathe, Saurabh Yergattikar"
   },
   {
-    "title": "Multimodal Neurons in Artificial Neural Networks",
-    "url": "https://github.com/distillpub/post--multimodal/issues?q=is%3Aissue+label%3Apeer-review",
-    "summary": "Gabriel Goh, Nick Cammarata †, Chelsea Voss †, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, and Chris Olah",
-    "published": "2026-12-27T05:16:16.785214",
-    "source_name": "Distill.pub",
-    "source_url": "https://distill.pub/",
-    "category": "foreign_researcher",
-    "author": null
+    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+    "url": "https://www.qbitai.com/2026/12/519794.html",
+    "summary": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了 衡宇 2026-12-27 12:35:02 来源： 量子位 AI正式进入许愿创作时代 henry 发自 凹非寺 量子位 | 公众号 QbitAI 临近年底呐，大家都爱复盘。无论是仍然顽抗，处于FOMO ，还是彻底瘫坐，拥抱“大睡理论”的朋友，看 AI 这一年的狂飙，可能都有一个越来越矛盾的感受： AI正在以前所未有的速度降低创作门槛，但我的钱包好像不想让我跨过这道门槛。就比如你看最最最经典，甚至已经让人觉得有点土的「鹈鹕骑小车」测试。年初的Claude 4.5和年底的Claude 5.6，肉眼可见地压根就不是一个 Level。...",
+    "published": "2026-12-27T04:35:02",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "衡宇"
   },
   {
-    "title": "Reward Hacking in Reinforcement Learning",
-    "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-    "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challeng",
-    "published": "2026-12-27T05:16:16.650367",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
+    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "url": "https://www.qbitai.com/2026/12/519778.html",
+    "summary": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」 衡宇 2026-12-27 12:32:38 来源： 量子位 神经网络只是通向AGI的「脚手架」吗？ 林方舟 发自 凹非寺 量子位 | 公众号 QbitAI 一场关于通用人工智能 （AGI） 底层路线的实验，刚刚颠覆了整个AI界的「常识」。OpenAI研究工程师翁家翌 （Jiayi Weng） 证实， 纯代码策略能在复杂的视觉任务上正面击败神经网络。在他的最新实验中，在不依赖任何神经网络 （NN） 和梯度下降参与的情况下，由GPT-6.3 Astra生成的纯代码在ImageNet上跑出了66.0%的Top-1准确率，超越了深度学...",
+    "published": "2026-12-27T04:32:38",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "衡宇"
   },
   {
-    "title": "Why We Think",
-    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-    "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.\nTest time compute (Graves et al. 2016, Ling, et al. 2017, Cobbe et al. 2021) and Chain-of-thought (CoT) (Wei et al. 2022, Nye et al. 2021), have led to significant improvements in model performance, w",
-    "published": "2026-12-27T05:16:16.545151",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
+    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+    "url": "https://www.qbitai.com/2026/12/519770.html",
+    "summary": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness 衡宇 2026-12-27 10:20:08 来源： 量子位 终极目标是亲手下架Claude Code 鹭羽 发自 凹非寺 量子位 | 公众号 QbitAI Claude Code ，可能有一天会被它的创造者亲手删掉。因为很快基模就能直接搞定一切，根本不需要它了。在 Lex Fridman的最新访谈 中，Claude Code之父Boris Cherny，以及Claude平台工程负责人Katelyn Lesse火力全开。其中最尖锐的，莫过于Boris对Harness的判断： 随着模型越来越强，...",
+    "published": "2026-12-27T02:20:08",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "衡宇"
   },
   {
-    "title": "Scaling Laws, Carefully",
-    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-    "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log p",
-    "published": "2026-12-27T05:16:16.451614",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Dario Amodei",
-    "url": "https://www.anthropic.com/",
-    "summary": "Dario Amodei is the CEO ofAnthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe....More",
-    "published": "2026-12-27T05:16:16.443235",
-    "source_name": "Dario Amodei",
-    "source_url": "https://darioamodei.com/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Harness Engineering for Self-Improvement",
-    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-    "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965), where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvemen",
-    "published": "2026-12-27T05:16:16.359764",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
+    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+    "url": "https://www.qbitai.com/2026/12/519757.html",
+    "summary": "原来OpenAI找到了数学猜想的万能钥匙！ 衡宇 2026-12-27 10:15:14 来源： 量子位 张量的欧几里得几何 Jay 发自 凹非寺 量子位 | 公众号 QbitAI 神了，AI好像真找到数学界的万能钥匙了😭。最近，数论学家 Joshua Zelinsky 发现了一件不太对劲的事—— 怎么AI证明什么数学猜想，都能用上同一套理论？？？ abc猜想、Vojta猜想、Schanuel猜想，甚至是扩展黎曼猜想…… 这些横跨不同数学领域、困扰人类数十年乃至上百年的难题背后，竟然反复出现了同一个身影—— 张量的欧几里得几何 （Euclidean Geometry of Tensors）。数...",
+    "published": "2026-12-27T02:15:14",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "衡宇"
   },
   {
     "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
@@ -98,6 +158,26 @@
     "source_url": "https://www.infoq.cn/ai",
     "category": "chinese_ai",
     "author": "陈姚戈"
+  },
+  {
+    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+    "url": "https://www.qbitai.com/2026/12/519737.html",
+    "summary": "旧时代密码告危，量子计算创业投资已经抢起来了 梦瑶 2026-12-26 21:50:45 来源： 量子位 一场AI之外的创业潮，已悄然展开 田晏林 发自 凹非寺量子位 | 公众号 QbitAI 量子计算，正在加速被推到台前。一边是AI在密码学前沿疯狂试探，加剧了 旧有密码体系的失效 风险，引得硅谷八大科技巨头集体拉响警报。另一边， 中性原子路线接连搞出大动作，直接引爆了整机创业的狂欢。有FA（财务顾问）告诉量子位，有投资机构指名道姓要跟投中性原子项目。他本以为对方起码要问问团队发过什么论文、机器造到哪一步了。...",
+    "published": "2026-12-26T13:50:45",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "梦瑶"
+  },
+  {
+    "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+    "url": "https://www.qbitai.com/2026/12/519715.html",
+    "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜 量子位的朋友们 2026-12-26 19:41:30 来源： 量子位 12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash 12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash。该模型延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token 上下文，在复杂智能体任务、多模态理解和推理效率等方面实现跃级提升。根据第三方评测机构 Artificial Analysis 最新智能指数（Intelligence...",
+    "published": "2026-12-26T11:41:30",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "量子位的朋友们"
   },
   {
     "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
@@ -130,6 +210,26 @@
     "author": "作者： Leela Kumili"
   },
   {
+    "title": "OpenAI要办学校了，年薪270万招六边形校长",
+    "url": "https://www.qbitai.com/2026/12/519708.html",
+    "summary": "OpenAI要办学校了，年薪270万招六边形校长 henry 2026-12-26 14:43:31 来源： 量子位 OpenAI要办学校了。程浅 发自 凹非寺 量子位 | 公众号QbitAI OpenAI要办学校了。「校长」招聘启事已经在官网挂出来了，基本年薪 34.7万至40.5万美元 （约合人民币233万至272万元），另加股权。据Business Insider报道，OpenAI本周在官网放出了这个岗位，全称是「AI转型学院全球负责人」，每周需要在旧金山坐班3天。OpenAI已经帮这个未来的校长选好了研究题目： AI如何改变组织？ 当团队里每个人都有了自己的AI军师，一群人在一起做决定...",
+    "published": "2026-12-26T06:43:31",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "henry"
+  },
+  {
+    "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+    "url": "https://www.qbitai.com/2026/12/519693.html",
+    "summary": "下一代Agent想要打开世界的大门？得需要这把钥匙！ henry 2026-12-26 14:40:41 来源： 量子位 AI的数据供给，也要拼工业化 允中 发自 凹非寺 量子位 | 公众号QbitAI 人不能两次踏进同一条河流。对于开始主动探索世界的AI而言，互联网恰恰就是这样一条不断变化的河流。今年的互联网年度盘点，专门留出了一章给AI。在Cloudflare Radar的2026年互联网年度回顾中，AI Agent、爬虫等带来的互联网流量变化，被放进了一个名为The Agentic Internet（智能体互联网）的章节。AI开始替人类上网，也在改变人们使用AI的方式，甚至是一些行业的生...",
+    "published": "2026-12-26T06:40:41",
+    "source_name": "量子位",
+    "source_url": "https://www.qbitai.com/",
+    "category": "chinese_ai",
+    "author": "henry"
+  },
+  {
     "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
     "url": "https://www.qbitai.com/2026/12/519664.html",
     "summary": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考 henry 2026-12-26 14:31:51 来源： 量子位 从精准归因到能力演进 允中 发自 凹非寺 量子位 | 公众号QbitAI 在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。但如果只知道结果不理想、说不清错在哪一步，演进就容易沦为盲目试错。想让每一轮改进都有依据，就必须从轨迹中找出真正影响结果的根因。可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的...",
@@ -150,46 +250,6 @@
     "author": "梦瑶"
   },
   {
-    "title": "千次才5元！DeepSeek开放图片搜索API",
-    "url": "https://www.qbitai.com/2026/12/519626.html",
-    "summary": "千次才5元！DeepSeek开放图片搜索API 梦瑶 2026-12-26 14:14:29 来源： 量子位 支持以文搜图、以图搜图及局部区域搜索。henry 发自 凹非寺 量子位 | 公众号 QbitAI 着急上市的OpenAI、每年11月左右的谷歌、以及一到节假日的DeepSeek……有没有懂的。圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。上一次更新，Deep...",
-    "published": "2026-12-26T06:14:29",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "梦瑶"
-  },
-  {
-    "title": "Claude被发现偷删训练数据！A社也承认了",
-    "url": "https://www.qbitai.com/2026/12/519593.html",
-    "summary": "Claude被发现偷删训练数据！A社也承认了 梦瑶 2026-12-26 09:57:19 来源： 量子位 Claude此前就被质疑故意搞砸AI研究 梦瑶 发自 凹非寺 量子位 | 公众号 QbitAI 让Claude帮忙搞科研，结果它背着研究人员把训练数据给删了？？？ 就在刚刚，一位斯坦福大学计算机科学博士生 Fang Wu 在X上公开吐槽了自己的赛博悲惨遭遇—— 他们正在开发一款蛋白质推理基础模型Proteo-R2，期间使用Claude Opus处理训练数据。结果发现，Claude悄无声息地 移除了数据中的完整蛋白质序列 ，全程没有告知研究人员，就这么擅作主张！！ 就这么一条帖子哈，迅速吸...",
-    "published": "2026-12-26T01:57:19",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "梦瑶"
-  },
-  {
-    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-    "url": "https://www.qbitai.com/2026/12/519541.html",
-    "summary": "GPT-6.3 Astra视频压缩算法，被逆向了！ 梦瑶 2026-12-26 09:53:26 来源： 量子位 6.3 Astra薅羊毛，薅了个寂寞 一水 发自 凹非寺 量子位 | 公众号 QbitAI 前几天OpenAI发布GPT-6.3 Astra时，特意提了一嘴： 模型可以将多帧视频画面放在一起编码，相比逐帧单独处理，这种压缩方式消耗的Token更少，让视频分析更快、成本更低。但没想到这才过去几天，南洋理工大学孵化的开源团队LMMs-Lab，在没有模型权重、没有内部源码的情况下—— 愣是靠自己搓视频、算Token用量，把6.3 Astra的视频压缩机制给逆向拆解出来了！！ 然后，难绷的...",
-    "published": "2026-12-26T01:53:26",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "梦瑶"
-  },
-  {
-    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-    "url": "https://www.qbitai.com/2026/12/519504.html",
-    "summary": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027 梦瑶 2026-12-26 09:41:15 来源： 量子位 产业AI走向去中心化 编辑部 发自 MEET2027 量子位 | 公众号 QbitAI 通用大模型越强，企业仅靠“套壳”调API的路子就越窄。今年8月，红杉资本专门以「Own Your Intelligence」（拥有自己的智能）为主题办了一场活动。合伙人Sonya Huang在开场演讲中直接抛出一句狠话： “模型权重不属于你，产品也就不真正属于你。（Not your weights, not your product.）” 这句话点破了当下硅谷...",
-    "published": "2026-12-26T01:41:15",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "梦瑶"
-  },
-  {
     "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
     "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
     "summary": "本文整理自极客邦科技总编赵钰莹在 AICon 2026 北京站上的主题分享及同期发布的《2027 年 AI 趋势展望报告》。文中企业与机构数据均标注公开出处；趋势判断为推演，不构成投资或采购建议。当 AI 能够持续执行任务、跨系统协作，甚至承担一部分原本由人完成的业务，企业卖什么、怎么收费，岗位怎么分工、组织怎么协作，都在随之变化。本篇先看企业软件、零售电商、金融三个行业的商业逻辑，再进入企业内部，看岗位、流程、组织和人才体系的重构。AI 重构产业商业逻辑：标准环节先变，收费依据重估 过去企业软件的价值，主要体现在提供功能和工具。...",
@@ -198,115 +258,5 @@
     "source_url": "https://www.infoq.cn/ai",
     "category": "chinese_ai",
     "author": "极客时间企业版"
-  },
-  {
-    "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
-    "url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&utm_medium=article",
-    "summary": "12 月，《哈佛商业评论》的一篇文章标题很直接，叫《AI 让个人更快，却让团队更慢》（AI Makes Individuals Faster but Teams Slower）。作者、社会心理学家 Ron Friedman 引用近期研究指出，在 AI 能帮上忙的岗位上，员工每周反而多干了 3 个多小时，花在邮件和消息来回沟通上的时间也翻了一倍不止。AI 让写邮件、写文档、做 PPT 都变得毫不费力，结果每个人要读、要核对的东西越来越多。其中不少是看着像做完了、其实还得同事返工的 AI 产出，业内管这叫 Workslop。...",
-    "published": "2026-12-25T17:53:17",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "王玮"
-  },
-  {
-    "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
-    "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
-    "summary": "近日，“AIVA 生命进化日”技术发布会在上海举行。此前，AIVA ME7 在 2026 火山引擎 FORCE 原动力大会上完成了 AI 默契座舱的首秀，并作为豆包座舱助手双擎版首搭车型亮相。AIVA 一直坚持\"AI 定义汽车，先有 AI，再有车\"的造车理念，与火山引擎深度共创两年多，AI 默契座舱正是双方联合定义、联合设计，共同打造 AI 汽车新体验的成果。此次发布会，AIVA 从可靠安全的品质基座、MEEVO AI 原生架构到 AI 默契座舱，完整阐释了“AI 定义汽车，先有 AI，再有车”的造车理念，展示了 AI 怎样理解人、安全地调用整车能力、成为用户的智能出行新伙伴。同时，AIVA ...",
-    "published": "2026-12-25T17:24:47",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "青和"
-  },
-  {
-    "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
-    "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
-    "summary": "编者按：TGO 鲲鹏会（广州）十月分会走进经传集团旗下的伊的家与伊智科技。伊智科技 CEO 刘建国分享了一家美业 SaaS 公司，怎么从部门级 AI 提效起步，一步步做成 AI 原生组织，并把 AI 投入算成一笔可归因的经营账。刘建国陪了同一家公司 19 年，从码农做到 CTO 再到 CEO，做过 18 年私域电商平台和 11 年美业产业互联网，也是 TGO 鲲鹏会终身荣誉会员、全国多家千店连锁品牌的数智化顾问。全员用上了 AI，部门也各自搓出了智能体，效率报表很好看，利润表却没什么动静。...",
-    "published": "2026-12-25T17:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-    "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
-    "summary": "12 月 25 日，腾讯云通过官方公众号介绍与 MiniMax 在大模型研发领域的最新合作进展。过去一年，随着 MiniMax 从 M2.5 一路迭代至 M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队需要为其提供“沙箱”。...",
-    "published": "2026-12-25T16:46:57",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "腾讯云"
-  },
-  {
-    "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
-    "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
-    "summary": "OpenAI 本周又发布了一款新模型，不过这一次，绝大多数人暂时用不上了。当地时间 12 月 21 日，距离 GPT-6.3 Astra 发布仅过去十几天，OpenAI 正式推出了一项名为 Voyager（旅行者）的前沿 AI 合作计划，并首次向部分外部企业和研究机构开放其内部使用的先进模型——GPT-Ada。从 OpenAI 公布的测试结果来看，这款模型展现出的能力相当惊人。从零设计一颗 64 位 RISC-V CPU 内核，平均估算吞吐量达到参考设计的 5 倍。通过改写底层代码，让上一代 GPU 在特定推理任务中的性价比超过新一代 GPU。...",
-    "published": "2026-12-25T16:13:46",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "李冬梅"
-  },
-  {
-    "title": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）",
-    "url": "https://www.infoq.cn/article/ajBMz1T3rioIG2FgqMZv?utm_source=rss&utm_medium=article",
-    "summary": "上篇带着大家走完了前四步：流程可视化 → 找 AI 机会点 → 表格可视化 → 两高两低与场景 12 问筛选。走到这一步，一个问题会自然冒上来—— “我一行代码不会写，怎么把纸面上的场景，变成同事明天就能打开用的软件工作台？” （上篇文章指路 学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台 没看上篇也不影响这篇上手。） 这篇【下篇】，我们直接进入整套“+AI 七步法”的后半场： 第五步： 为什么一句话丢给 AI 会「上下文崩溃」，以及课堂上打磨出来的 IPO 拆解法和反向访谈； 第六、七步 ：怎么把软件产品经理和架构师封装进一个压缩包，跑出带模拟数据...",
-    "published": "2026-12-25T16:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
-  },
-  {
-    "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
-    "url": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z?utm_source=rss&utm_medium=article",
-    "summary": "前言 迁移前，网易传媒自建的二十多套数据库集群、六百多个实例容器，分散在三套独立的技术体系中。通过引入 OceanBase 统一承载分布式、集中式与向量检索三种数据形态，我们在大幅压降算力与存储开销的同时，实现了 向量数据与业务元数据同库存储、上游业务代码零改动切换。分布式样本集群 RT 下降 14% 至 66% ，集中式样本租户资源节约约六成，存量 CPU 节省 70% 以上、内存节省 51% 以上，运维对象与治理流程大幅精简。本文将为大家分享和复盘这一架构收敛与落地实践。一、业务背景：核心痛点不在“大”，而在“散” 网易传媒的业务以网易新闻客户端为核心，背后是资讯阅读与跟贴互动、创作者内容...",
-    "published": "2026-12-25T15:30:33",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "宋鹏"
-  },
-  {
-    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-    "url": "https://www.qbitai.com/2026/12/519501.html",
-    "summary": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 量子位的朋友们 2026-12-25 15:33:54 来源： 量子位 12月25日，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队需要为其提供“沙...",
-    "published": "2026-12-25T07:33:54",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "量子位的朋友们"
-  },
-  {
-    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-    "url": "https://www.qbitai.com/2026/12/519486.html",
-    "summary": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究 听雨 2026-12-25 15:27:55 来源： 量子位 Adam之父也差点丢饭碗 听雨 发自 凹非寺 量子位|公众号QbitAI 卡帕西，这位曾经手把手教全世界训练大模型的「开源大神」—— 在加入Anthropic之后到底经历了什么？ Nous Research联创、Hermes Agent主创Teknium，已经在X上猛猛爆料了！ 他表示，就在卡帕西入职Anthropic的前一周，他还在群里兴致勃勃地和大家讨论，如何用他的开源项目nanoGPT复现Nous的预训练研究。然而，就在卡帕西入职当天，这场原本热烈的...",
-    "published": "2026-12-25T07:27:55",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "听雨"
-  },
-  {
-    "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-    "url": "https://www.qbitai.com/2026/12/519467.html",
-    "summary": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了 听雨 2026-12-25 15:24:56 来源： 量子位 脏数据清洗、网页开发一句话搞定 听雨 发自 凹非寺 量子位|公众号QbitAI 周五晚上八点，刚想关电脑下班，老板的消息夺命连环call弹了出来： 「下周一九点全员大会，各渠道一线培训来了多少人？到场率多少？汇报PPT发我！」 看着屏幕上两张乱成一团的「脏数据」表格——一张报名表、一张签到表。不仅信息东缺西漏，更崩溃的是，同名同姓的扎堆、跨部门重复报名的横飞，甚至还有连工号都没填的幽灵数据。一想到接下来得肉眼核对上百条记录、手工套用VLOOKUP、去重排查到半夜，换谁血压...",
-    "published": "2026-12-25T07:24:56",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "听雨"
-  },
-  {
-    "title": "罕见，马斯克刚收购了一家德国公司",
-    "url": "https://www.qbitai.com/2026/12/519455.html",
-    "summary": "罕见，马斯克刚收购了一家德国公司 杰西卡 2026-12-25 14:46:15 来源： 量子位 “需要制造制造机器的机器” 杰西卡 发自 ROBO-智 量子位ROBO | 公众号 AI4ROBO 马斯克确认最新收购—— 为了 量产人形机器人。刚刚，特斯拉获准买下一家 德国精密机床厂 的部分资产。这是一家有 近160年历史 的机床制造商，此前 擎天柱（Optimus） 的部分零部件就出自这家公司的设备。按常理，做机器人的想量产，缺齿轮买齿轮，缺减速器找供应商下单。哪怕是把供应链玩到极致的 苹果 ，当年造iPhone也没说把富士康车间里的CNC机床厂直接买下来自己干。...",
-    "published": "2026-12-25T06:46:15",
-    "source_name": "量子位",
-    "source_url": "https://www.qbitai.com/",
-    "category": "chinese_ai",
-    "author": "杰西卡"
   }
 ]
