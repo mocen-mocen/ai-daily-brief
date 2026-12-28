@@ -1,5 +1,115 @@
 [
   {
+    "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+    "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+    "summary": "根据项目维护者在 2026 年北美 KubeCon + CloudNativeCon 大会上发布的 公告 ，CNCF 毕业项目、分布式追踪系统 Jaeger 发布首个一体化的 AI 辅助排障与 GenAI 可观测性功能预览版。这些实验性功能已在 Jaeger v2.22 中提供，结合了产品内置的自然语言助手、原生 Model Context Protocol（MCP）工具、可复用的诊断技能，以及面向生成式 AI 工作负载的专用 Trace 视图。这项新功能瞄准的痛点是那些不得不排查生产事故的管理员。大型系统的 Trace 包含成百上千个 Span，定位故障原因往往需要人工梳理。而 AI 应用又...",
+    "published": "2026-12-28T13:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "作者： Matt Saunders"
+  },
+  {
+    "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+    "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+    "summary": "亚马逊云科技在 re:Invent 大会上宣布 AWS Assurance 正式可用，这是一项合规服务，用 AI 来让审计证据保持持续更新，而不是在每次审计前数周才集中收集证据。该服务可跨账户和区域监控资源，并将扫描结果映射到 15 个以上的合规框架控制项，包括 SOC 2、PCI DSS、NIST 800-53 和 FedRAMP。团队可以通过 IAM Identity Center 以 Web 应用方式打开 Assurance；由于它接入了 AWS Organizations，既可以覆盖整个组织，也可以只覆盖选定的组织单元。AWS 安全博客 将 CloudTrail、AWS Config、...",
+    "published": "2026-12-28T12:00:00",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "Steef-Jan Wiggers"
+  },
+  {
+    "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+    "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
+    "summary": "本文作者为 QCon 认证架构师在线项目 学员。文章是他们课程结业的收尾之作，反映了他们对于 AI 与现代软件架构交叉领域的集体学习成果。从“构建”到“信任”的转变 软件现代化始终受成本、风险和不确定性的制约。遗留系统在被替换之前必须被理解，架构需要重新设计，而且已有业务行为必须在整个过程中得到保护。...",
+    "published": "2026-12-28T11:15:36",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "作者：Dominic Perry, Mohan Raj Murugesan"
+  },
+  {
+    "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+    "url": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP?utm_source=rss&utm_medium=article",
+    "summary": "开发者通常会从自己正在构建的内容出发，例如移动端应用、云工作负载、游戏或人工智能 (AI) 功能。因此，最先关注的往往是所使用的框架、引擎、模型或服务。但当软件真正触及用户后，另一个因素开始变得重要，那就是软件运行所依赖的计算架构。它会影响应用的响应速度、云工作负载的运行效率、游戏的流畅度，以及端侧 AI 功能的实际表现。如今，99% 的智能手机运行在 Arm 架构之上，Arm 架构占据近半数出货到头部云服务提供商的算力，Arm 架构芯片累计出货量已逾 3,500 亿颗。...",
+    "published": "2026-12-28T10:50:43",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "Arm"
+  },
+  {
+    "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+    "url": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI?utm_source=rss&utm_medium=article",
+    "summary": "” 10 天前，浙江大学博士生孙俊涵（Junhan Sun）的一句话，让 AI 圈吵了起来。有人期待这是世界模型的重要突破，也有人追问：论文呢？代码呢？怎么证明？ 12 月 23 日，孙俊涵终于拿出了新的公开演示。这次公开的 INTACT-Zero，把讨论从一句宣言拉回到了具体实验。据项目页面介绍，该策略模型约有 1800 万参数，每项任务使用 500 至 1000 条仿真轨迹进行训练，不使用真实世界数据，也不经过真机数据微调，直接部署到实体机器人上。...",
+    "published": "2026-12-28T10:45:38",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "褚杏娟"
+  },
+  {
+    "title": "Multimodal Neurons in Artificial Neural Networks",
+    "url": "https://github.com/distillpub/post--multimodal/issues?q=is%3Aissue+label%3Apeer-review",
+    "summary": "Gabriel Goh, Nick Cammarata †, Chelsea Voss †, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, and Chris Olah",
+    "published": "2026-12-28T05:46:22.273338",
+    "source_name": "Distill.pub",
+    "source_url": "https://distill.pub/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Reward Hacking in Reinforcement Learning",
+    "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+    "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challeng",
+    "published": "2026-12-28T05:46:22.248194",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Why We Think",
+    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+    "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.\nTest time compute (Graves et al. 2016, Ling, et al. 2017, Cobbe et al. 2021) and Chain-of-thought (CoT) (Wei et al. 2022, Nye et al. 2021), have led to significant improvements in model performance, w",
+    "published": "2026-12-28T05:46:22.153803",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Scaling Laws, Carefully",
+    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+    "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log p",
+    "published": "2026-12-28T05:46:22.047886",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Dario Amodei",
+    "url": "https://www.anthropic.com/",
+    "summary": "Dario Amodei is the CEO ofAnthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe....More",
+    "published": "2026-12-28T05:46:21.936035",
+    "source_name": "Dario Amodei",
+    "source_url": "https://darioamodei.com/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
+    "title": "Harness Engineering for Self-Improvement",
+    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+    "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965), where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvemen",
+    "published": "2026-12-28T05:46:21.822679",
+    "source_name": "Lilian Weng",
+    "source_url": "https://lilianweng.github.io/",
+    "category": "foreign_researcher",
+    "author": null
+  },
+  {
     "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
     "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
     "summary": "作者：飞野 编辑：蔡芳芳 每次 OpenAI 发布新模型，社交媒体上最先刷屏的，往往是各种令人惊艳的 3D 场景、动画和游戏演示。但在 OpenAI 内部，员工实际让 AI 承担着另一类截然不同的工作：代码迁移、老系统升级、安全审计，以及清理那些长期没人愿意碰的冗余代码。OpenAI 开发者体验与社区负责人（欧洲、中东及非洲地区）Vaibhav Srivastav（以下简称 VB），最近就用 GPT-6.3 Astra 的持续模式清理了一遍 OpenAI 的开发者文档， 一次删掉了 近 3 万行冗余代码。他还公开展示过一个 连续运行超过 17 小时的 Codex 任务。除了让 AI 在后台埋头...",
@@ -20,64 +130,14 @@
     "author": "飞野"
   },
   {
-    "title": "Reward Hacking in Reinforcement Learning",
-    "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-    "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challeng",
-    "published": "2026-12-27T17:57:36.072507",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Why We Think",
-    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-    "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.\nTest time compute (Graves et al. 2016, Ling, et al. 2017, Cobbe et al. 2021) and Chain-of-thought (CoT) (Wei et al. 2022, Nye et al. 2021), have led to significant improvements in model performance, w",
-    "published": "2026-12-27T17:57:35.985130",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Multimodal Neurons in Artificial Neural Networks",
-    "url": "https://github.com/distillpub/post--multimodal/issues?q=is%3Aissue+label%3Apeer-review",
-    "summary": "Gabriel Goh, Nick Cammarata †, Chelsea Voss †, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, and Chris Olah",
-    "published": "2026-12-27T17:57:35.973470",
-    "source_name": "Distill.pub",
-    "source_url": "https://distill.pub/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Scaling Laws, Carefully",
-    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-    "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log p",
-    "published": "2026-12-27T17:57:35.645757",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Dario Amodei",
-    "url": "https://www.anthropic.com/",
-    "summary": "Dario Amodei is the CEO ofAnthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe....More",
-    "published": "2026-12-27T17:57:35.569167",
-    "source_name": "Dario Amodei",
-    "source_url": "https://darioamodei.com/",
-    "category": "foreign_researcher",
-    "author": null
-  },
-  {
-    "title": "Harness Engineering for Self-Improvement",
-    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-    "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965), where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvemen",
-    "published": "2026-12-27T17:57:35.551683",
-    "source_name": "Lilian Weng",
-    "source_url": "https://lilianweng.github.io/",
-    "category": "foreign_researcher",
-    "author": null
+    "title": "终极剧透！2026 龙蜥操作系统大会全议程硬核来袭",
+    "url": "https://xie.infoq.cn/article/55f9b44ae28d9c4e8cabe762f?utm_source=rss&utm_medium=article",
+    "summary": "",
+    "published": "2026-12-27T13:52:55",
+    "source_name": "InfoQ AI",
+    "source_url": "https://www.infoq.cn/ai",
+    "category": "chinese_ai",
+    "author": "OpenAnolis小助手"
   },
   {
     "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
@@ -162,7 +222,7 @@
   {
     "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
     "url": "https://www.qbitai.com/2026/12/519737.html",
-    "summary": "旧时代密码告危，量子计算创业投资已经抢起来了 梦瑶 2026-12-26 21:50:45 来源： 量子位 一场AI之外的创业潮，已悄然展开 田晏林 发自 凹非寺量子位 | 公众号 QbitAI 量子计算，正在加速被推到台前。一边是AI在密码学前沿疯狂试探，加剧了 旧有密码体系的失效 风险，引得硅谷八大科技巨头集体拉响警报。另一边， 中性原子路线接连搞出大动作，直接引爆了整机创业的狂欢。有FA（财务顾问）告诉量子位，有投资机构指名道姓要跟投中性原子项目。他本以为对方起码要问问团队发过什么论文、机器造到哪一步了。...",
+    "summary": "一边是AI在密码学前沿疯狂试探，加剧了 旧有密码体系的失效 风险，引得硅谷八大科技巨头集体拉响警报。另一边， 中性原子路线接连搞出大动作，直接引爆了整机创业的狂欢。有FA（财务顾问）告诉量子位，有投资机构指名道姓要跟投中性原子项目。他本以为对方起码要问问团队发过什么论文、机器造到哪一步了。...",
     "published": "2026-12-26T13:50:45",
     "source_name": "量子位",
     "source_url": "https://www.qbitai.com/",
@@ -248,15 +308,5 @@
     "source_url": "https://www.qbitai.com/",
     "category": "chinese_ai",
     "author": "梦瑶"
-  },
-  {
-    "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-    "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
-    "summary": "本文整理自极客邦科技总编赵钰莹在 AICon 2026 北京站上的主题分享及同期发布的《2027 年 AI 趋势展望报告》。文中企业与机构数据均标注公开出处；趋势判断为推演，不构成投资或采购建议。当 AI 能够持续执行任务、跨系统协作，甚至承担一部分原本由人完成的业务，企业卖什么、怎么收费，岗位怎么分工、组织怎么协作，都在随之变化。本篇先看企业软件、零售电商、金融三个行业的商业逻辑，再进入企业内部，看岗位、流程、组织和人才体系的重构。AI 重构产业商业逻辑：标准环节先变，收费依据重估 过去企业软件的价值，主要体现在提供功能和工具。...",
-    "published": "2026-12-25T18:00:00",
-    "source_name": "InfoQ AI",
-    "source_url": "https://www.infoq.cn/ai",
-    "category": "chinese_ai",
-    "author": "极客时间企业版"
   }
 ]
